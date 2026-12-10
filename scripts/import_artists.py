@@ -5,7 +5,7 @@ from PIL import Image, ImageOps
 from bs4 import BeautifulSoup
 s=requests.Session()
 s.headers['User-Agent']='DJSycakPortraitImporter/1.0 (https://github.com/jirimalyska/djsycak)'
-out=Path('artists');out.mkdir(exist_ok=True)
+
 names=[
   "Karel Gott",
   "Lucie (band)",
@@ -158,6 +158,9 @@ names=[
   "Robin Schulz",
   "Lost Frequencies"
 ]
+names=list(dict.fromkeys(['Freddie Mercury','Helena Vondráčková']+names+["Petr Janda","Dalibor Janda","Pavel Bobek","Karel Černoch","Karel Zich","Václav Neckář","Jiří Korn","Pavel Vítek","Stanislav Hložek","Petr Kotvald","Leoš Mareš","Janek Ledecký","Pavel Callta","Ben Cristovao","Sebastian (Czech singer)","Lenny (Czech singer)","Bára Basiková","Ilona Csáková","Monika Absolonová","Leona Machálková","Petra Janů","Jitka Zelenková","Yvonne Přenosilová","Eva Pilarová","Naďa Urbánková","Hana Hegerová","Lenka Filipová","Vladimír Mišík","Michal Prokop","Ivan Mládek","František Ringo Čech","Petr Spálený","Milan Drobný","Kamil Střihavka","Aleš Brichta","Daniel Landa","Petr Kolář (singer)","Miro Jaroš","Adam Ďurica","Zuzana Smatanová","Emma Drobná","Celeste Buckingham","Tina (Slovak singer)","Sima (singer)","Rytmus (rapper)","Ego (rapper)","Majk Spirit","Kali (rapper)","Pavol Habera","Jožo Ráž","Beáta Dubasová","Jana Kocianová","Karol Duchoň","Marcela Laiferová","Mária Čírová","Peter Cmorik","Miro Šmajda","Tereza Mašková","Debbi (singer)","Václav Noid Bárta","Marta Jandová","David Koller","Richard Krajčo","Tomáš Hanák","Petr Bende","Ondřej Brzobohatý","Vojtěch Dyk","Matěj Ruppert","Jan Bendig","Pavel Novák (singer)","Milan Chladil","Karel Štědrý","Josef Zíma","Jiří Štědroň","Karel Hála","Eva Olmerová","Bobby McFerrin","Louis Armstrong","Frank Sinatra","Ray Charles","Aretha Franklin","James Brown","Diana Ross","Donna Summer","Gloria Gaynor","Barry White","Tom Jones (singer)","Neil Diamond","Rod Stewart","Sting (musician)","Paul McCartney","John Lennon","George Harrison","Ringo Starr","Bob Marley","Bruce Springsteen","Eric Clapton","Joe Cocker","Bryan Ferry","Annie Lennox","Sade (singer)","Bonnie Tyler","Belinda Carlisle","Laura Branigan","Alphaville (band)","Falco (musician)","Nena","Thomas Anders","Dieter Bohlen","CC Catch","Sabrina Salerno","Sophie Ellis-Bextor","Anastacia","Dido (singer)","Nelly Furtado","Gwen Stefani","Fergie (singer)","Justin Timberlake","Usher (musician)","Pitbull (rapper)","Flo Rida","Sean Paul","Enrique Iglesias","Ricky Martin","Marc Anthony","Luis Fonsi","Daddy Yankee","PSY","Pharrell Williams","Jason Derulo","Sia","Ellie Goulding","Bebe Rexha","Ava Max","Rita Ora","Jessie J","Sam Smith","Lewis Capaldi","Harry Styles","Justin Bieber","Olivia Rodrigo","Billie Eilish","Chappell Roan","Sabrina Carpenter","Moby","Fatboy Slim","Paul van Dyk","Paul Oakenfold","Benny Benassi","Bob Sinclar","Eric Prydz","Alex Gaudino","Inna","Alexandra Stan","Edward Maya","Basshunter","Cascada","September (singer)","Kate Ryan","DJ Bobo","Masterboy","Captain Jack (band)","Mr. President (band)","Rednex","Whigfield","Sash!","Lou Bega","Las Ketchup","Los del Río","Chumbawamba","Smash Mouth","The Offspring","Green Day","Red Hot Chili Peppers","Oasis (band)","Blur (band)","R.E.M.","The Killers","Kings of Leon","The Police","Dire Straits","Status Quo (band)","Deep Purple","Led Zeppelin","Black Sabbath","Ozzy Osbourne","Chester Bennington","Kurt Cobain","Dolores O'Riordan","Marie Fredriksson","Amy Winehouse"]))
+existing=Path('artists')
+out=Path('artist-review');out.mkdir(exist_ok=True)
 def get(url, **params):
     for attempt in range(4):
         r=s.get(url,params=params,timeout=45)
@@ -182,13 +185,13 @@ def portrait(img,group):
         side=max(right-x,bottom-y)*1.5;cx=(x+right)/2;cy=(y+bottom)/2
     else:
         x,y,fw,fh=max(faces,key=lambda f:f[2]*f[3])
-        if fw<min(w,h)*0.09:raise ValueError('face too small')
+        if fw<min(w,h)*0.16:raise ValueError('face too small')
         side=max(fw,fh)*2.5;cx=x+fw/2;cy=y+fh*0.65
     side=min(side,w,h);left=max(0,min(w-side,cx-side/2));top=max(0,min(h-side,cy-side/2))
     crop=img.crop((int(left),int(top),int(left+side),int(top+side)))
     return ImageOps.fit(crop,(400,400),method=Image.Resampling.LANCZOS),len(faces) if group else max(f[2] for f in faces)/min(w,h)
 def candidate(file,group):
-    page=api('commons.wikimedia.org',action='query',titles='File:'+file,prop='imageinfo',iiprop='url|extmetadata|mime',iiurlwidth=640)['query']['pages'][0]
+    page=api('commons.wikimedia.org',action='query',titles='File:'+file,prop='imageinfo',iiprop='url|extmetadata|mime',iiurlwidth=1000)['query']['pages'][0]
     info=page['imageinfo'][0];m=info['extmetadata']
     def val(k):return m.get(k,{}).get('value','')
     lic=val('LicenseShortName');url=val('LicenseUrl')
@@ -205,6 +208,8 @@ def candidate(file,group):
 records=[];missing=[];used=set()
 for name in names:
     try:
+        filename=re.sub(r'[<>:"/|?*]','-',name)+'.webp'
+        if (existing/filename).exists():continue
         time.sleep(0.6)
         plain=name.split(' (')[0];group=plain in groups
         pages=api('en.wikipedia.org',action='query',titles=name,redirects=1,prop='pageimages',piprop='name',pilicense='free')['query']['pages']
@@ -217,10 +222,10 @@ for name in names:
                 try:return (file,*candidate(file,group))
                 except Exception as e:errors.append(str(e))
             return None
-        chosen=try_files(candidates)
+        chosen=try_files(candidates) if name not in ('Freddie Mercury','Helena Vondráčková') else None
         if not chosen:
-            results=api('commons.wikimedia.org',action='query',list='search',srnamespace=6,srsearch='"'+plain+'" '+('band' if group else 'portrait'),srlimit=8)['query']['search']
-            chosen=try_files([p['title'].removeprefix('File:') for p in results if p['title'].removeprefix('File:') not in candidates])
+            results=api('commons.wikimedia.org',action='query',list='search',srnamespace=6,srsearch='"'+plain+'" '+('band' if group else 'portrait'),srlimit=15)['query']['search']
+            chosen=try_files([p['title'].removeprefix('File:') for p in results if p['title'].removeprefix('File:') not in candidates or name in ('Freddie Mercury','Helena Vondráčková')])
         if not chosen:raise ValueError('; '.join(errors[-4:]) or 'no candidates')
         file,img,score,author,lic,url,source=chosen
         filename=re.sub(r'[<>:"/|?*]','-',name)+'.webp'
@@ -232,4 +237,4 @@ for name in names:
 (out/'credits.json').write_text(json.dumps(records,ensure_ascii=False,indent=2),encoding='utf-8')
 (out/'import-report.json').write_text(json.dumps(missing,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Imported',len(records),'of',len(names))
-if len(records)<26: raise SystemExit('Not enough portraits for animation')
+if not records: raise SystemExit('No new portraits found')
