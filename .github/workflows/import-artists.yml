@@ -1,0 +1,23 @@
+name: Import artist portraits
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/import-artists.yml'
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow beautifulsoup4
+      - run: python scripts/import_artists.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: artist-portraits-review
+          path: artists/
