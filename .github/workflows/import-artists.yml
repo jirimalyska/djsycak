@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/import-artists.yml'
+      - 'scripts/import_artists.py'
 permissions:
   contents: read
 jobs:
@@ -18,6 +19,7 @@ jobs:
       - run: pip install requests pillow beautifulsoup4
       - run: python scripts/import_artists.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: artist-portraits-review
           path: artists/
