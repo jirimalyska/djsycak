@@ -1,0 +1,58 @@
+name: Approve artist portraits
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Import workflow run ID
+        required: true
+        type: string
+      approved:
+        description: Approved exact filenames separated by semicolons, or ALL after review
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: read
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: artist-portraits-review
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: artist-review
+      - name: Merge approved portraits without overwriting existing files
+        env:
+          APPROVED: ${{ inputs.approved }}
+        run: |
+          python - <<'PY'
+          import json, os, shutil
+          from pathlib import Path
+          src=Path('artist-review'); dst=Path('artists')
+          old=json.loads((dst/'credits.json').read_text())
+          new=json.loads((src/'credits.json').read_text())
+          approved=os.environ['APPROVED'].strip()
+          selected=set(x.strip() for x in approved.split(';'))
+          byfile={x['file']:x for x in old}
+          count=0
+          for x in new:
+              f=x['file']
+              if approved!='ALL' and f not in selected: continue
+              if Path(f).name!=f or not f.endswith('.webp'): raise ValueError(f)
+              if (dst/f).exists(): continue
+              if not all(x.get(k) for k in ('author','license','license_url','source')): raise ValueError(f)
+              shutil.copyfile(src/f,dst/f)
+              byfile[f]=x
+              count+=1
+          if not count: raise SystemExit('No new approved files')
+          (dst/'credits.json').write_text(json.dumps(list(byfile.values()),ensure_ascii=False,indent=2))
+          print('Added',count)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artists/
+          git commit -m "Add reviewed artist portraits"
+          git push
