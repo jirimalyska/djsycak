@@ -177,7 +177,7 @@ for name in names:
         info=page['imageinfo'][0];m=info['extmetadata']
         def val(k):return m.get(k,{}).get('value','')
         lic=val('LicenseShortName');url=val('LicenseUrl')
-        if not re.fullmatch(r'CC BY(?:-SA)? [234]\\.0|CC0',lic,re.I):raise ValueError('license '+lic)
+        if not re.fullmatch(r'CC BY(?:-SA)? [234][.]0|CC0',lic,re.I):raise ValueError('license '+lic)
         if not url.startswith('https://creativecommons.org/'):raise ValueError('license URL')
         if val('Restrictions') or val('DeletionReason'):raise ValueError('additional restrictions')
         author=BeautifulSoup(val('Artist'),'html.parser').get_text(' ',strip=True)
@@ -195,3 +195,4 @@ for name in names:
 (out/'credits.json').write_text(json.dumps(records,ensure_ascii=False,indent=2),encoding='utf-8')
 (out/'import-report.json').write_text(json.dumps(missing,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Imported',len(records),'of',len(names))
+if len(records)<26: raise SystemExit('Not enough portraits for animation')
