@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m py_compile scripts/import_artists.py
       - run: pip install requests pillow beautifulsoup4 opencv-python-headless
       - run: python scripts/import_artists.py
       - uses: actions/upload-artifact@v4
