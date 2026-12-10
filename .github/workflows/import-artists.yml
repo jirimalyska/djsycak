@@ -10,7 +10,7 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,4 +32,4 @@ jobs:
         if: always()
         with:
           name: artist-portraits-review
-          path: artists/
+          path: artist-review/
