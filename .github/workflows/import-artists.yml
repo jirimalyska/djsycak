@@ -17,7 +17,16 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m py_compile scripts/import_artists.py
-      - run: pip install requests pillow beautifulsoup4 opencv-python-headless
+      - run: python -m pip install requests pillow beautifulsoup4 "numpy==1.26.4" "opencv-python-headless==4.10.0.84"
+      - name: Verify face detector
+        run: |
+          python - <<'PY'
+          import cv2, numpy as np
+          print(cv2.__version__, cv2.__file__)
+          detector = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+          assert not detector.empty()
+          detector.detectMultiScale(np.zeros((100,100), dtype=np.uint8))
+          PY
       - run: python scripts/import_artists.py
       - uses: actions/upload-artifact@v4
         if: always()
