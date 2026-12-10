@@ -1,0 +1,1 @@
+Nahrajte sem obaly LP ve formátu JPG, PNG, WebP nebo AVIF. Web je načte automaticky.
