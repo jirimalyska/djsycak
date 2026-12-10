@@ -200,7 +200,7 @@ def candidate(file,group):
     if info['mime'] not in ('image/jpeg','image/png','image/webp'):raise ValueError('not photo format')
     img=Image.open(io.BytesIO(get(info.get('thumburl',info['url'])).content))
     img=ImageOps.exif_transpose(img).convert('RGB')
-        img,score=portrait(img,group)
+    img,score=portrait(img,group)
     return img,score,author,lic,url,info['descriptionurl']
 records=[];missing=[];used=set()
 for name in names:
