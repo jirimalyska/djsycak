@@ -172,12 +172,14 @@ def api(host,**p):
     return get('https://'+host+'/w/api.php',format='json',formatversion=2,**p).json()
 detector=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
 groups=set("Lucie|Kryštof|Mirai|Chinaski|Kabát|Olympic|Elán|IMT Smile|No Name|Tublatanka|Desmod|Team|Jelen|Wohnout|Divokej Bill|Mandrage|Slza|Ready Kirken|Buty|Support Lesbiens|Monkey Business|Queen|The Beatles|ABBA|Bee Gees|Boney M.|Wham!|Genesis|Roxette|A-ha|Depeche Mode|Pet Shop Boys|Erasure|Modern Talking|Backstreet Boys|Spice Girls|Coldplay|Imagine Dragons|Bon Jovi|U2|AC/DC|Guns N' Roses|Metallica|Nirvana|Linkin Park|The Cranberries|Scorpions|Europe|Aerosmith|The Rolling Stones|Pink Floyd|Alice Deejay|2 Unlimited|Scooter|Safri Duo|Culture Beat|Snap!|La Bouche|Corona|Eiffel 65|Vengaboys|Aqua|Faithless|Daft Punk|Swedish House Mafia".split('|'))
+replacements={"Lucie":"David Koller","Kryštof":"Richard Krajčo","Mirai":"Mirai Navrátil","Chinaski":"Michal Malátný","Kabát":"Josef Vojtek","Olympic":"Petr Janda","Elán":"Jožo Ráž","IMT Smile":"Ivan Tásler","No Name":"Igor Timko","Tublatanka":"Maťo Ďurinda","Desmod":"Mário Kuly Kollár","Team":"Pavol Habera","Jelen":"Jindra Polák","Wohnout":"Matěj Homola","Divokej Bill":"Václav Bláha (musician)","Mandrage":"Vít Starý","Slza":"Petr Lexa","Ready Kirken":"Michal Hrůza","Buty":"Radek Pastrňák","Support Lesbiens":"Kryštof Michal","Monkey Business":"Matěj Ruppert","Queen":"Freddie Mercury","The Beatles":"John Lennon","ABBA":"Agnetha Fältskog","Bee Gees":"Barry Gibb","Boney M.":"Liz Mitchell","Wham!":"George Michael","Genesis":"Phil Collins","Roxette":"Marie Fredriksson","A-ha":"Morten Harket","Depeche Mode":"Dave Gahan","Pet Shop Boys":"Neil Tennant","Erasure":"Andy Bell (singer)","Modern Talking":"Thomas Anders","Backstreet Boys":"Nick Carter","Spice Girls":"Melanie C","Coldplay":"Chris Martin","Imagine Dragons":"Dan Reynolds","Bon Jovi":"Jon Bon Jovi","U2":"Bono","AC/DC":"Brian Johnson","Guns N' Roses":"Axl Rose","Metallica":"James Hetfield","Nirvana":"Kurt Cobain","Linkin Park":"Chester Bennington","The Cranberries":"Dolores O'Riordan","Scorpions":"Klaus Meine","Europe":"Joey Tempest","Aerosmith":"Steven Tyler","The Rolling Stones":"Mick Jagger","Pink Floyd":"David Gilmour","Alice Deejay":"Judith Pronk","2 Unlimited":"Anita Doth","Scooter":"H. P. Baxxter","Safri Duo":None,"Culture Beat":"Tania Evans","Snap!":"Penny Ford","La Bouche":"Melanie Thornton","Corona":"Olga Souza","Eiffel 65":"Jeffrey Jey","Vengaboys":"Kim Sasabone","Aqua":"Lene Nystrøm","Faithless":"Maxi Jazz","Daft Punk":None,"Swedish House Mafia":None,"Alphaville":"Marian Gold","Masterboy":"Trixi Delgado","Captain Jack":"Franky Gee","Mr. President":"LayZee","Rednex":None,"Las Ketchup":None,"Los del Río":None,"Chumbawamba":None,"Smash Mouth":"Steve Harwell","The Offspring":"Dexter Holland","Green Day":"Billie Joe Armstrong","Red Hot Chili Peppers":"Anthony Kiedis","Oasis":"Liam Gallagher","Blur":"Damon Albarn","R.E.M.":"Michael Stipe","The Killers":"Brandon Flowers","Kings of Leon":"Caleb Followill","The Police":"Sting (musician)","Dire Straits":"Mark Knopfler","Status Quo":"Francis Rossi","Deep Purple":"Ian Gillan","Led Zeppelin":"Robert Plant","Black Sabbath":"Ozzy Osbourne","Cascada":"Natalie Horler","Sash!":"Sascha Lappessen"}
+names=list(dict.fromkeys(x for n in names if (x:=replacements.get(n.split(' (')[0],n)) and x.split(' (')[0] not in groups))
 def portrait(img,group):
     w,h=img.size
     gray=cv2.equalizeHist(cv2.cvtColor(np.array(img),cv2.COLOR_RGB2GRAY))
     faces=detector.detectMultiScale(gray,scaleFactor=1.08,minNeighbors=5,minSize=(24,24))
     faces=[tuple(map(int,f)) for f in faces if f[2]>=min(w,h)*0.065]
-    if not faces:raise ValueError('no visible face')
+    if len(faces)!=1:raise ValueError('exactly one visible face required')
     if group:
         if len(faces)<2:raise ValueError('group needs multiple visible faces')
         x=min(f[0] for f in faces);y=min(f[1] for f in faces)
@@ -211,7 +213,7 @@ for name in names:
         filename=re.sub(r'[<>:"/|?*]','-',name)+'.webp'
         if (existing/filename).exists():continue
         time.sleep(0.6)
-        plain=name.split(' (')[0];group=plain in groups
+        plain=name.split(' (')[0];group=False
         pages=api('en.wikipedia.org',action='query',titles=name,redirects=1,prop='pageimages',piprop='name',pilicense='free')['query']['pages']
         lead=pages[0].get('pageimage')
         candidates=[lead] if lead else []
