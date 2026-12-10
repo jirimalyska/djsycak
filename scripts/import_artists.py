@@ -1,0 +1,197 @@
+import requests, time, re, json, html, io
+from pathlib import Path
+from PIL import Image, ImageOps
+from bs4 import BeautifulSoup
+s=requests.Session()
+s.headers['User-Agent']='DJSycakPortraitImporter/1.0 (https://github.com/jirimalyska/djsycak)'
+out=Path('artists');out.mkdir(exist_ok=True)
+names=[
+  "Karel Gott",
+  "Lucie (band)",
+  "Michal David",
+  "Ewa Farna",
+  "Věra Špinarová",
+  "Hana Zagorová",
+  "Lucie Bílá",
+  "Helena Vondráčková",
+  "Waldemar Matuška",
+  "Jiří Schelinger",
+  "Petr Muk",
+  "David Stypka",
+  "Iveta Bartošová",
+  "Kryštof (band)",
+  "Mirai (band)",
+  "Chinaski (band)",
+  "Kabát (band)",
+  "Olympic (band)",
+  "Marie Rottrová",
+  "Jana Kirschner",
+  "Miroslav Žbirka",
+  "Elán (band)",
+  "Vašo Patejdl",
+  "Richard Müller (singer)",
+  "IMT Smile",
+  "No Name (band)",
+  "Tublatanka",
+  "Peter Nagy",
+  "Marika Gombitová",
+  "Desmod",
+  "Team (band)",
+  "Katarína Knechtová",
+  "Kristína (singer)",
+  "Dara Rolins",
+  "Marta Kubišová",
+  "Anna K.",
+  "Tomáš Klus",
+  "Xindl X",
+  "Marek Ztracený",
+  "Jelen (band)",
+  "Wohnout",
+  "Divokej Bill",
+  "Mandrage",
+  "Slza (band)",
+  "Ready Kirken",
+  "Buty",
+  "Support Lesbiens",
+  "Monkey Business (band)",
+  "Dan Bárta",
+  "Aneta Langerová",
+  "Michael Jackson",
+  "Madonna",
+  "Whitney Houston",
+  "Queen (band)",
+  "Freddie Mercury",
+  "Elvis Presley",
+  "The Beatles",
+  "ABBA",
+  "Bee Gees",
+  "Boney M.",
+  "Tina Turner",
+  "Cher",
+  "Cyndi Lauper",
+  "George Michael",
+  "Wham!",
+  "Prince (musician)",
+  "David Bowie",
+  "Elton John",
+  "Billy Joel",
+  "Stevie Wonder",
+  "Lionel Richie",
+  "Phil Collins",
+  "Genesis (band)",
+  "Roxette",
+  "A-ha",
+  "Depeche Mode",
+  "Pet Shop Boys",
+  "Erasure",
+  "Modern Talking",
+  "Sandra (singer)",
+  "Kim Wilde",
+  "Samantha Fox",
+  "Rick Astley",
+  "Kylie Minogue",
+  "Robbie Williams",
+  "Backstreet Boys",
+  "Spice Girls",
+  "Britney Spears",
+  "Christina Aguilera",
+  "Shakira",
+  "Jennifer Lopez",
+  "Lady Gaga",
+  "Rihanna",
+  "Beyoncé",
+  "Katy Perry",
+  "Taylor Swift",
+  "Adele",
+  "Ed Sheeran",
+  "Bruno Mars",
+  "The Weeknd",
+  "Dua Lipa",
+  "Miley Cyrus",
+  "Pink (singer)",
+  "Coldplay",
+  "Imagine Dragons",
+  "Bon Jovi",
+  "Bryan Adams",
+  "U2",
+  "AC/DC",
+  "Guns N' Roses",
+  "Metallica",
+  "Nirvana (band)",
+  "Linkin Park",
+  "The Cranberries",
+  "Scorpions (band)",
+  "Europe (band)",
+  "Aerosmith",
+  "The Rolling Stones",
+  "Pink Floyd",
+  "Gigi D'Agostino",
+  "Alice Deejay",
+  "2 Unlimited",
+  "Scooter (band)",
+  "Safri Duo",
+  "Scatman John",
+  "Haddaway",
+  "Culture Beat",
+  "Snap!",
+  "Dr. Alban",
+  "La Bouche",
+  "Corona (band)",
+  "Eiffel 65",
+  "Vengaboys",
+  "Aqua (band)",
+  "ATB",
+  "Darude",
+  "Robert Miles",
+  "Faithless",
+  "Daft Punk",
+  "Avicii",
+  "David Guetta",
+  "Calvin Harris",
+  "Tiësto",
+  "Armin van Buuren",
+  "Martin Garrix",
+  "Swedish House Mafia",
+  "Alan Walker (music producer)",
+  "Kygo",
+  "Robin Schulz",
+  "Lost Frequencies"
+]
+def get(url, **params):
+    for attempt in range(4):
+        r=s.get(url,params=params,timeout=45)
+        if r.status_code in (429,500,502,503,504):
+            time.sleep(5*(attempt+1));continue
+        r.raise_for_status();return r
+    raise RuntimeError('HTTP retry limit')
+def api(host,**p):
+    return get('https://'+host+'/w/api.php',format='json',formatversion=2,**p).json()
+records=[];missing=[];used=set()
+for name in names:
+    try:
+        time.sleep(0.6)
+        pages=api('en.wikipedia.org',action='query',titles=name,redirects=1,prop='pageimages',piprop='name',pilicense='free')['query']['pages']
+        file=pages[0].get('pageimage')
+        if not file or file in used: raise ValueError('no unique free lead image')
+        page=api('commons.wikimedia.org',action='query',titles='File:'+file,prop='imageinfo',iiprop='url|extmetadata|mime',iiurlwidth=640)['query']['pages'][0]
+        info=page['imageinfo'][0];m=info['extmetadata']
+        def val(k):return m.get(k,{}).get('value','')
+        lic=val('LicenseShortName');url=val('LicenseUrl')
+        if not re.fullmatch(r'CC BY(?:-SA)? [234]\\.0|CC0',lic,re.I):raise ValueError('license '+lic)
+        if not url.startswith('https://creativecommons.org/'):raise ValueError('license URL')
+        if val('Restrictions') or val('DeletionReason'):raise ValueError('additional restrictions')
+        author=BeautifulSoup(val('Artist'),'html.parser').get_text(' ',strip=True)
+        if not author:raise ValueError('missing author')
+        if info['mime'] not in ('image/jpeg','image/png','image/webp'):raise ValueError('not photo format')
+        img=Image.open(io.BytesIO(get(info.get('thumburl',info['url'])).content))
+        img=ImageOps.exif_transpose(img).convert('RGB')
+        img=ImageOps.fit(img,(400,400),method=Image.Resampling.LANCZOS)
+        filename=re.sub(r'[<>:"/\\\\|?*]','-',name)+'.webp'
+        img.save(out/filename,'WEBP',quality=84)
+        records.append(dict(name=name,file=filename,author=author,license=lic,license_url=url,source=info['descriptionurl'],changes='Square crop, resized, WebP; grayscale on website'))
+        used.add(file);print('OK',name,flush=True)
+    except Exception as e:
+        missing.append(dict(name=name,reason=str(e)));print('SKIP',name,e,flush=True)
+(out/'credits.json').write_text(json.dumps(records,ensure_ascii=False,indent=2),encoding='utf-8')
+(out/'import-report.json').write_text(json.dumps(missing,ensure_ascii=False,indent=2),encoding='utf-8')
+print('Imported',len(records),'of',len(names))
