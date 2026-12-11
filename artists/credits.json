@@ -12,30 +12,6 @@
     "peak_year": 1966
   },
   {
-    "name": "Lucie (band)",
-    "file": "Lucie (band).webp",
-    "author": "Xmetov",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lucie_(2014).JPG",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 6,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Michal David",
-    "file": "Michal David.webp",
-    "author": "Pejsek10",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:DavidMic.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.15673289183222958,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
     "name": "Ewa Farna",
     "file": "Ewa Farna.webp",
     "author": "Fryta 73 derivative work: Kacir",
@@ -46,42 +22,6 @@
     "face_score": 0.6053240740740741,
     "needs_identity_review": true,
     "peak_year": 2018
-  },
-  {
-    "name": "Lucie Bílá",
-    "file": "Lucie Bílá.webp",
-    "author": "David Sedlecký",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lucie_B%C3%ADl%C3%A1_2017.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.44339622641509435,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Waldemar Matuška",
-    "file": "Waldemar Matuška.webp",
-    "author": "Oleghomola",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Oleg_Homola_Waldemar_Matuska_1980title.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.5041666666666667,
-    "needs_identity_review": true,
-    "peak_year": 1966
-  },
-  {
-    "name": "Jiří Schelinger",
-    "file": "Jiří Schelinger.webp",
-    "author": "soukromý archiv Milana Schelingera",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD_Schelinger_(9).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.662621359223301,
-    "needs_identity_review": true,
-    "peak_year": 1976
   },
   {
     "name": "Petr Muk",
@@ -96,54 +36,6 @@
     "peak_year": 1996
   },
   {
-    "name": "Iveta Bartošová",
-    "file": "Iveta Bartošová.webp",
-    "author": "David Sedlecký",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:IBartosova_20.9.2008.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.36081242532855434,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Kryštof (band)",
-    "file": "Kryštof (band).webp",
-    "author": "KRYŠTOF PETERKA",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Immunology_live_1998.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
-    "name": "Mirai (band)",
-    "file": "Mirai (band).webp",
-    "author": "Thirteen-fri",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:TSURUKAME_Minatomirai.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Chinaski (band)",
-    "file": "Chinaski (band).webp",
-    "author": "KateřinaFořtová",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:StepanSkoch.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
     "name": "Olympic (band)",
     "file": "Olympic (band).webp",
     "author": "AlegroBravo",
@@ -154,102 +46,6 @@
     "face_score": 5,
     "needs_identity_review": true,
     "peak_year": 1966
-  },
-  {
-    "name": "Miroslav Žbirka",
-    "file": "Miroslav Žbirka.webp",
-    "author": "David Sedlecký",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Miroslav_%C5%BDbirka_2018.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.6864583333333333,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Elán (band)",
-    "file": "Elán (band).webp",
-    "author": "Daniel Caha",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:El%C3%A1n_2026.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 9,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Richard Müller (singer)",
-    "file": "Richard Müller (singer).webp",
-    "author": "Bojars",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Richard_M%C3%BCller_2023-01.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.3875,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "No Name (band)",
-    "file": "No Name (band).webp",
-    "author": "rich701",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Two_man_band_in_blackface.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
-    "name": "Peter Nagy",
-    "file": "Peter Nagy.webp",
-    "author": "Globetrotter19",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:1956_Wandgem%C3%A4lde,_Mikl%C3%B3s_Gimes,_H%C5%B1v%C3%B6sv%C3%B6lgyistrasse,_2026_Pasar%C3%A9t.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.3224043715846995,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Marika Gombitová",
-    "file": "Marika Gombitová.webp",
-    "author": "Gustont",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:MG_Luxor_00_crop.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.65,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Team (band)",
-    "file": "Team (band).webp",
-    "author": "Jim Summaria",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bob_Dylan_and_The_Band_-_1974.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Kristína (singer)",
-    "file": "Kristína (singer).webp",
-    "author": "Aktiv I Oslo.no from Oslo, Norway",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_aktivioslo_-_Slovakia_-_Kristina_Pelakova_(1).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.390625,
-    "needs_identity_review": true,
-    "peak_year": 2018
   },
   {
     "name": "Dara Rolins",
@@ -264,30 +60,6 @@
     "peak_year": 1986
   },
   {
-    "name": "Marta Kubišová",
-    "file": "Marta Kubišová.webp",
-    "author": "Ben Skála",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Marta_Kubi%C5%A1ov%C3%A1_portrait.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.42916666666666664,
-    "needs_identity_review": true,
-    "peak_year": 1966
-  },
-  {
-    "name": "Anna K.",
-    "file": "Anna K..webp",
-    "author": "Anna Migdał- Mikuli",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Anna_Migda%C5%82-Mikuli.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.4854368932038835,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
     "name": "Xindl X",
     "file": "Xindl X.webp",
     "author": "David Sedlecký",
@@ -298,90 +70,6 @@
     "face_score": 0.22604790419161677,
     "needs_identity_review": true,
     "peak_year": 2018
-  },
-  {
-    "name": "Jelen (band)",
-    "file": "Jelen (band).webp",
-    "author": "SupaHotGlue",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Skupina_Jelen_2018.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 5,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Mandrage",
-    "file": "Mandrage.webp",
-    "author": "BajaSt",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mandrage_(Kladno,_Siluety_tour_II).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Slza (band)",
-    "file": "Slza (band).webp",
-    "author": "Palickap",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Slza_01.JPG",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Buty",
-    "file": "Buty.webp",
-    "author": "Bridget2023",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Attendees_of_Agiri_Festival_11.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Support Lesbiens",
-    "file": "Support Lesbiens.webp",
-    "author": "Svatava",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kapela_SL_-_foto.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
-    "name": "Dan Bárta",
-    "file": "Dan Bárta.webp",
-    "author": "David Sedlecký",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Dan_B%C3%A1rta_2013.JPG",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.415625,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
-    "name": "Aneta Langerová",
-    "file": "Aneta Langerová.webp",
-    "author": "Jindřich Nosek (NoJin)",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Aneta_Langerov%C3%A1_(2022).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.4979166666666667,
-    "needs_identity_review": true,
-    "peak_year": 2005
   },
   {
     "name": "Michael Jackson",
@@ -406,66 +94,6 @@
     "face_score": 0.21770833333333334,
     "needs_identity_review": true,
     "peak_year": 1986
-  },
-  {
-    "name": "Whitney Houston",
-    "file": "Whitney Houston.webp",
-    "author": "EWBroadnaux",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Depicting_picture_shows_Queen_Whitney_Princess_Elizabeth_the_3rd,_presents_painting_of_motif_portrait_of_Princess_Elizabeth_14th_representing_ancestor_ail_divine_True_deity_living_Christ.png",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.340625,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Freddie Mercury",
-    "file": "Freddie Mercury.webp",
-    "author": "Carl Lender",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.09375,
-    "needs_identity_review": true,
-    "peak_year": 1976
-  },
-  {
-    "name": "The Beatles",
-    "file": "The Beatles.webp",
-    "author": "Ronnie Liew",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Beatles_wax_dummes_(2).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 5,
-    "needs_identity_review": true,
-    "peak_year": 1966
-  },
-  {
-    "name": "Bee Gees",
-    "file": "Bee Gees.webp",
-    "author": "Misaochan2",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bee_Gees_memorial.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1976
-  },
-  {
-    "name": "Boney M.",
-    "file": "Boney M..webp",
-    "author": "Andrew Hurley from Wallasey, England, United Kingdom",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kim_Wilde_and_Her_Band_(14521503596).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1976
   },
   {
     "name": "Tina Turner",
@@ -502,42 +130,6 @@
     "face_score": 0.159375,
     "needs_identity_review": true,
     "peak_year": 1986
-  },
-  {
-    "name": "Wham!",
-    "file": "Wham!.webp",
-    "author": "Pat Moran",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ben_obrien_wham_city_comedy_performing.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Prince (musician)",
-    "file": "Prince (musician).webp",
-    "author": "SpeakingArch",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Prince,_20th_century_CE,_Rajasthan._Himachal_State_Museum,_Shimla.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.09405255878284924,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "David Bowie",
-    "file": "David Bowie.webp",
-    "author": "Adam Bielawski",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.2222222222222222,
-    "needs_identity_review": true,
-    "peak_year": 1976
   },
   {
     "name": "Elton John",
@@ -588,90 +180,6 @@
     "peak_year": 1986
   },
   {
-    "name": "Phil Collins",
-    "file": "Phil Collins.webp",
-    "author": "Will Ireland, Courtesy of Concord",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Phil_Collins,_2025_for_%22Eras%22_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.19479166666666667,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Genesis (band)",
-    "file": "Genesis (band).webp",
-    "author": "Andrea Frazzetta",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Watch_band_2024.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 8,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Roxette",
-    "file": "Roxette.webp",
-    "author": "Dmitry Avdeev",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Roxette_at_the_Beacon,_September_2012.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "A-ha",
-    "file": "A-ha.webp",
-    "author": "Jamesbond raul",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:A-haBandMadrid.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Depeche Mode",
-    "file": "Depeche Mode.webp",
-    "author": "Brianhphoto",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Depeche_mode_in_portland_Nov_2023.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 6,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Pet Shop Boys",
-    "file": "Pet Shop Boys.webp",
-    "author": "The Sound Stage",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pet_Shop_Boys_interview_2013_still.png",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Erasure",
-    "file": "Erasure.webp",
-    "author": "Richard Humphrey",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Erasure_-_Cambridge_Corn_Exchange_-_September_2007_-_geograph.org.uk_-_3731835.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
     "name": "Sandra (singer)",
     "file": "Sandra (singer).webp",
     "author": "Nuță Lucian from Cluj-Napoca, Romania",
@@ -708,18 +216,6 @@
     "peak_year": 1986
   },
   {
-    "name": "Rick Astley",
-    "file": "Rick Astley.webp",
-    "author": "Raph_PH",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Glasto2023_(149_of_468)_(53009108914)_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.325,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
     "name": "Kylie Minogue",
     "file": "Kylie Minogue.webp",
     "author": "QuentinCurran",
@@ -730,30 +226,6 @@
     "face_score": 0.303125,
     "needs_identity_review": true,
     "peak_year": 1986
-  },
-  {
-    "name": "Backstreet Boys",
-    "file": "Backstreet Boys.webp",
-    "author": "Toglenn",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 5,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Spice Girls",
-    "file": "Spice Girls.webp",
-    "author": "Alive Network Entertainment Agency",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Spice_Forever_tribute_band_022.png",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1996
   },
   {
     "name": "Britney Spears",
@@ -824,18 +296,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3640552995391705,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
-    "name": "Beyoncé",
-    "file": "Beyoncé.webp",
-    "author": "Raph_PH",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.26555555555555554,
     "needs_identity_review": true,
     "peak_year": 2005
   },
@@ -912,18 +372,6 @@
     "peak_year": 2018
   },
   {
-    "name": "Miley Cyrus",
-    "file": "Miley Cyrus.webp",
-    "author": "Melissa Rose from USA",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:93.3_FLZ_Jingle_Ball_Tampa_Florida_IMG_6955_(11490119034)_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.11458333333333333,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
     "name": "Pink (singer)",
     "file": "Pink (singer).webp",
     "author": "Raph_PH",
@@ -934,42 +382,6 @@
     "face_score": 0.428125,
     "needs_identity_review": true,
     "peak_year": 2005
-  },
-  {
-    "name": "Coldplay",
-    "file": "Coldplay.webp",
-    "author": "Raph_PH",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:ColdplayWembley120925_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
-    "name": "Imagine Dragons",
-    "file": "Imagine Dragons.webp",
-    "author": "Lunchbox LP",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Imagine_Dragons_Bring_Their_Debut_Album_%22Night_Visions%22_to_Walmart_Soundcheck_(8293915999).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Bon Jovi",
-    "file": "Bon Jovi.webp",
-    "author": "Mark Kent",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bonjoviband2013.png",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
   },
   {
     "name": "Bryan Adams",
@@ -984,66 +396,6 @@
     "peak_year": 1986
   },
   {
-    "name": "U2",
-    "file": "U2.webp",
-    "author": "Remy",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:U2_on_Joshua_Tree_Tour_2017_Brussels_8-1-17.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "AC/DC",
-    "file": "AC-DC.webp",
-    "author": "wetwebwork",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Stacey_band_at_606_Club.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Guns N' Roses",
-    "file": "Guns N' Roses.webp",
-    "author": "Nekkuda",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:VozaRock.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 6,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Metallica",
-    "file": "Metallica.webp",
-    "author": "DickDaniels ( http://carolinabirds.org/ )",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Metallic_Starling_group_RWD3.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Nirvana (band)",
-    "file": "Nirvana (band).webp",
-    "author": "Nirvana Studios - Custom Circus",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nirvana_Studios_%E2%80%A2_Custom_Circus%E2%80%A2_Mara_Vicente_(Daniella_Vol%27s_daughter)_%E2%80%A2_Le_Cabaret_Rock_band_2013.png",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
     "name": "Linkin Park",
     "file": "Linkin Park.webp",
     "author": "James Minchin III (rights holder), CeriRoberts (Warner Records representative)",
@@ -1054,114 +406,6 @@
     "face_score": 9,
     "needs_identity_review": true,
     "peak_year": 2005
-  },
-  {
-    "name": "The Cranberries",
-    "file": "The Cranberries.webp",
-    "author": "CircuitiUmani",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Electric_Blue_Experience_-_band_portrait_-_2026.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 4,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Scorpions (band)",
-    "file": "Scorpions (band).webp",
-    "author": "Carlos Delgado",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Scorpions_-_01.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 5,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Europe (band)",
-    "file": "Europe (band).webp",
-    "author": "Stein-Vidar Andersen",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Europe_live_in_T%C3%B8nsberg_2025_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 5,
-    "needs_identity_review": true,
-    "peak_year": 1986
-  },
-  {
-    "name": "Aerosmith",
-    "file": "Aerosmith.webp",
-    "author": "https://www.flickr.com/photos/daigooliva/ https://www.flickr.com/photos/c32/ https://www.flickr.com/photos/edvill/ https://www.flickr.com/people/photo_grafitti/ https://www.flickr.com/photos/c32/",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Aerosmith_member.png",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "The Rolling Stones",
-    "file": "The Rolling Stones.webp",
-    "author": "Raph_PH",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1966
-  },
-  {
-    "name": "Pink Floyd",
-    "file": "Pink Floyd.webp",
-    "author": "Skayvanpour",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kavan_band_2013.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 6,
-    "needs_identity_review": true,
-    "peak_year": 1976
-  },
-  {
-    "name": "Scooter (band)",
-    "file": "Scooter (band).webp",
-    "author": "Discogs",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Scooter_Chapter_7.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Snap!",
-    "file": "Snap!.webp",
-    "author": "Dave Conner from Inverness, Scotland",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Northern_Constabulary_Pipe_Band_at_Pitlochry_Highland_Games_Scotland_(4984633254).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 4,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "La Bouche",
-    "file": "La Bouche.webp",
-    "author": "FOTO:Fortepan — ID 6295 : Adományozó/Donor: Ábrahám Gábor. archive copy at the Wayback Machine",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hat,_woman,_portrait,_ribbon_Fortepan_6295.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
-    "needs_identity_review": true,
-    "peak_year": 1996
   },
   {
     "name": "Corona (band)",
@@ -1176,30 +420,6 @@
     "peak_year": 1996
   },
   {
-    "name": "Vengaboys",
-    "file": "Vengaboys.webp",
-    "author": "Violent Music BV",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Vengaboys.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 4,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "ATB",
-    "file": "ATB.webp",
-    "author": "Pramod.v.mahajan",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pramod_Mahajan_portrait_2025.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.2833333333333333,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
     "name": "Robert Miles",
     "file": "Robert Miles.webp",
     "author": "Salim Lamrani",
@@ -1208,18 +428,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Robert_Miles_by_Salim_Lamrani_(cropped)_(377x500).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.29973474801061006,
-    "needs_identity_review": true,
-    "peak_year": 1996
-  },
-  {
-    "name": "Daft Punk",
-    "file": "Daft Punk.webp",
-    "author": "Sony Music Entertainment, additional editing by W.carter",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Daft_Punk_in_2013_2-_centered.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 2,
     "needs_identity_review": true,
     "peak_year": 1996
   },
@@ -1260,18 +468,6 @@
     "peak_year": 2018
   },
   {
-    "name": "Tiësto",
-    "file": "Tiësto.webp",
-    "author": "Brandon Lim",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:DJ_Ti%C3%ABsto_2011.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.5541666666666667,
-    "needs_identity_review": true,
-    "peak_year": 2005
-  },
-  {
     "name": "Armin van Buuren",
     "file": "Armin van Buuren.webp",
     "author": "Web Summit /Sam Barnes/Sportsfile",
@@ -1292,30 +488,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Martin_Garrix_(December_2026).png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.525,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Swedish House Mafia",
-    "file": "Swedish House Mafia.webp",
-    "author": "Gianluca199063",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Swedish_house_mafia_2.jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 3,
-    "needs_identity_review": true,
-    "peak_year": 2018
-  },
-  {
-    "name": "Kygo",
-    "file": "Kygo.webp",
-    "author": "CloudEleven567",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Wolfgang_Boss_presented_a_multi-platinum-gold_award_to_Kygo._(cropped)_(cropped).jpg",
-    "changes": "Face-focused square crop, resized, WebP; grayscale on website",
-    "face_score": 0.48932676518883417,
     "needs_identity_review": true,
     "peak_year": 2018
   },
