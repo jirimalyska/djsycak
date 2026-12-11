@@ -1,0 +1,24 @@
+name: Download live demo video
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/live-demo.yml'
+permissions:
+  contents: write
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p media
+          curl -fL --retry 2 -A 'Mozilla/5.0' 'https://www.pexels.com/download/video/4043986/' -o /tmp/demo.mp4
+          ffprobe -v error /tmp/demo.mp4
+          ffmpeg -y -i /tmp/demo.mp4 -an -vf 'scale=1280:-2' -c:v libx264 -crf 24 -movflags +faststart media/live-demo.mp4
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add media/live-demo.mp4
+          git commit -m 'Add Pexels illustrative demo video' || exit 0
+          git pull --rebase
+          git push
