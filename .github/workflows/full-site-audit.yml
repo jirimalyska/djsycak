@@ -15,13 +15,13 @@ jobs:
           const {AxeBuilder}=require('@axe-core/playwright');
           (async()=>{const browser=await chromium.launch({args:['--no-sandbox']});
           for(const mobile of [false,true]){
-            const page=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
+            const context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});const page=await context.newPage();
             const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
             await page.goto('https://jirimalyska.github.io/djsycak/?audit=132');
             await page.waitForFunction(()=>window.heroRevealed===true,{timeout:60000});
             const a=await new AxeBuilder({page}).analyze();
             console.log(JSON.stringify({mobile,violations:a.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})),errors},null,2));
             for(const id of ['vinylCollection','musicWall','liveExperience']){const el=page.locator('#'+id);if(await el.count()&&await el.isVisible()){await el.scrollIntoViewIfNeeded();await page.waitForTimeout(3000);console.log(id,await el.locator('img').evaluateAll(imgs=>({total:imgs.length,loaded:imgs.filter(i=>i.complete&&i.naturalWidth>0).length})));}}
-            console.log('Final errors',errors);await page.close();
+            console.log('Final errors',errors);await context.close();
           }await browser.close()})().catch(e=>{console.error(e);process.exit(1)});
           JS
