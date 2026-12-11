@@ -3075,7 +3075,7 @@
     "license": "Public domain",
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Helmfrid-sofa4_Touched.JPG",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "changes": "Artificial padding removed, resized, WebP; grayscale on website",
     "needs_identity_review": true,
     "peak_year": 1966
   },
