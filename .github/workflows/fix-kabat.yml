@@ -1,0 +1,43 @@
+name: Fix Kabat portrait
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fix-kabat.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pillow
+      - run: |
+          python - <<'PY'
+          import requests,json,io
+          from PIL import Image
+          from pathlib import Path
+          s=requests.Session()
+          s.headers['User-Agent']='DJ Sycak website portrait import/1.0 (vinyl@djsycak.cz)'
+          p=s.get('https://commons.wikimedia.org/w/api.php',params={'action':'query','titles':'File:Kabát Praha 2017 07.jpg','prop':'imageinfo','iiprop':'url','format':'json'},timeout=40)
+          p.raise_for_status()
+          info=next(iter(p.json()['query']['pages'].values()))['imageinfo'][0]
+          d=s.get(info['url'],timeout=60)
+          d.raise_for_status()
+          im=Image.open(io.BytesIO(d.content)).convert('RGB')
+          im.thumbnail((800,800),Image.Resampling.LANCZOS)
+          root=Path('artists')
+          name='Kabat-concert-2017.webp'
+          im.save(root/name,quality=92)
+          f=root/'credits.json'
+          a=json.loads(f.read_text())
+          a=[x for x in a if x['name']!='Kabát (band)']
+          a.append(dict(name='Kabát (band)',file=name,author='Michal Lenc',license='CC BY-SA 4.0',license_url='https://creativecommons.org/licenses/by-sa/4.0/',source='https://commons.wikimedia.org/wiki/File:Kabát_Praha_2017_07.jpg',changes='Resized, WebP; grayscale and crop on website',peak_year=2005,needs_identity_review=False))
+          f.write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
+          (root/'Kabát (band).webp').unlink(missing_ok=True)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artists
+          git diff --cached --quiet || (git commit -m "Replace incorrect Kabat image with concert photograph" && git push)
