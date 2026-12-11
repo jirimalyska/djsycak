@@ -1,0 +1,49 @@
+name: Mobile assets
+on:
+  push:
+    paths: ['.github/workflows/mobile-assets.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assets:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: pip install pillow requests
+      - run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          import requests,re
+          for folder,size in [('artists',300),('vinyl',240)]:
+              out=Path('mobile')/folder
+              out.mkdir(parents=True,exist_ok=True)
+              for p in Path(folder).iterdir():
+                  if p.suffix.lower() not in ('.jpg','.jpeg','.png','.webp','.avif'): continue
+                  with Image.open(p) as im:
+                      im=ImageOps.exif_transpose(im)
+                      im.thumbnail((size,size))
+                      im.save(out/p.name,format='WEBP',quality=72)
+          with Image.open('header.jpg') as im:
+              im=ImageOps.exif_transpose(im)
+              im.thumbnail((1000,1200))
+              im.save('mobile/header.webp',quality=78)
+          out=Path('fonts');out.mkdir(exist_ok=True)
+          url='https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;600&family=Barlow+Condensed:wght@600;700;800;900&display=swap'
+          r=requests.get(url,headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'},timeout=30);r.raise_for_status()
+          css=r.text
+          for i,u in enumerate(dict.fromkeys(re.findall(r'url\((https://[^)]+)\)',css))):
+              f='font-'+str(i)+'.woff2'
+              a=requests.get(u,timeout=30);a.raise_for_status();(out/f).write_bytes(a.content);css=css.replace(u,f)
+          (out/'local.css').write_text(css)
+          for family in ['barlow','barlowcondensed']:
+              a=requests.get('https://raw.githubusercontent.com/google/fonts/main/ofl/'+family+'/OFL.txt',timeout=30);a.raise_for_status();(out/(family+'-OFL.txt')).write_bytes(a.content)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mobile fonts
+          git diff --cached --quiet || (git commit -m "Generate mobile images and local fonts" && git pull --rebase origin main && git push origin main)
