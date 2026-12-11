@@ -1,0 +1,27 @@
+name: Vinyl gallery index
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'vinyl/**'
+      - '.github/workflows/vinyl-gallery-index.yml'
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('vinyl')
+          files=[{'type':'file','name':f.name} for f in sorted(p.iterdir()) if f.is_file() and f.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.avif'}]
+          (p/'gallery.json').write_text(json.dumps(files,ensure_ascii=False,indent=2))
+          print('Gallery covers:',len(files))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vinyl/gallery.json
+          git diff --cached --quiet || (git commit -m "Update static vinyl gallery index" && git push)
