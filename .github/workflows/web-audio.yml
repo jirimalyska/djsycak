@@ -11,6 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          for f in /etc/apt/sources.list.d/*; do
+            if [ -f "$f" ] && grep -q 'packages.microsoft.com' "$f"; then sudo mv "$f" "$f.disabled"; fi
+          done
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - run: |
           mkdir -p audio-web
           for f in plattenberg-peter-bengtsson-90s-eurodance-231592.mp3 grand_project-road-to-nowhere_medium-1-188063.mp3 arnaud136-eurodance-1mp3-353346.mp3; do
             ffmpeg -y -i "$f" -map 0:a:0 -map_metadata -1 -c:a libmp3lame -b:a 128k -ac 2 "audio-web/$f"
