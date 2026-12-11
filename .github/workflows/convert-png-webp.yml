@@ -1,0 +1,31 @@
+name: Convert PNG to WebP
+on:
+  push:
+    paths: ['.github/workflows/convert-png-webp.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  convert:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: pip install pillow
+      - run: |
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          for p in list(Path('.').glob('*.png'))+list(Path('artists').glob('*.png'))+list(Path('vinyl').glob('*.png')):
+              dest=p.with_suffix('.webp')
+              if dest.exists(): continue
+              with Image.open(p) as im:
+                  im.save(dest,'WEBP',quality=80,method=6)
+              print(p,p.stat().st_size,dest.stat().st_size)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.webp'
+          git diff --cached --quiet || (git commit -m "Add WebP alternatives" && git pull --rebase origin main && git push origin main)
