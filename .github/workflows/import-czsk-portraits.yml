@@ -23,3 +23,5 @@ jobs:
 # Restart corrected import
 
 # Retry missing artists and expand review queue
+
+# Retry all remaining candidates with personality notices retained
