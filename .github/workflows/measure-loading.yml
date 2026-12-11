@@ -10,9 +10,14 @@ jobs:
   measure:
     runs-on: ubuntu-24.04
     steps:
-      - run: sleep 90
       - run: npm install playwright
-      - run: npx playwright install --with-deps chromium
+      - run: |
+          for f in /etc/apt/sources.list.d/*; do
+            if [ -f "$f" ] && grep -q 'packages.microsoft.com' "$f"; then
+              sudo mv "$f" "$f.disabled"
+            fi
+          done
+          npx playwright install --with-deps chromium
       - run: |
           node <<'JS'
           const {chromium}=require('playwright');
