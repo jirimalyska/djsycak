@@ -1,0 +1,27 @@
+name: Measure website loading
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Optimize photos"]
+    types: [completed]
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    steps:
+      - run: npm install playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{const browser=await chromium.launch({headless:true});try{
+          for(const mobile of [false,true]){
+          const ctx=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
+          const page=await ctx.newPage();
+          if(mobile){const cdp=await ctx.newCDPSession(page);await cdp.send('Network.enable');await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:80,downloadThroughput:625000,uploadThroughput:125000});}
+          for(let i=0;i<2;i++){
+          await page.goto('https://jirimalyska.github.io/djsycak/?measure=121',{waitUntil:'domcontentloaded'});
+          await page.waitForFunction(()=>window.heroRevealed===true,{timeout:120000});
+          console.log(JSON.stringify(await page.evaluate(()=>({version:document.querySelector('.djfooter')?.innerText.match(/Verze webu [\d.]+/)?.[0],ms:performance.getEntriesByName('site-ready')[0]?.startTime,portraits:[...document.querySelectorAll('#artistGrid img')].filter(i=>i.complete&&i.naturalWidth).length,albums:[...document.querySelectorAll('#vinylTrack .vinylgroup:first-child img')].filter(i=>i.complete&&i.naturalWidth).length,bytes:performance.getEntriesByType('resource').reduce((s,r)=>s+r.transferSize,0)})),null,2),mobile?'mobile 5 Mbps':'desktop',i?'warm':'cold');
+          }await ctx.close();}
+          }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
