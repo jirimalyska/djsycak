@@ -1,0 +1,52 @@
+name: Optimize photos
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/optimize-photos.yml']
+permissions:
+  contents: write
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          import io
+          paths = [p for d in ('artists','vinyl') for p in Path(d).glob('*') if p.suffix.lower() in ('.webp','.jpg','.jpeg','.png')] + [Path(n) for n in ('header.jpg','portrait.jpg','beginning.jpg','lens.jpg','return.jpg') if Path(n).exists()]
+          before=after=changed=0
+          for p in paths:
+              old=p.stat().st_size
+              before+=old
+              try:
+                  with Image.open(p) as im:
+                      fmt=im.format
+                      if fmt not in ('JPEG','WEBP'):
+                          after+=old
+                          continue
+                      q=80
+                      if fmt=='JPEG' and getattr(im,'quantization',None):
+                          # Estimate existing JPEG quality from luminance quantization table.
+                          base=[16,11,10,16,24,40,51,61]
+                          scale=sum(im.quantization[0][i]/base[i] for i in range(8))/8*100
+                          q=max(25,round((5000/scale if scale>100 else (200-scale)/2)*.8))
+                      else:
+                          q=64
+                      out=io.BytesIO()
+                      ImageOps.exif_transpose(im).save(out,format=fmt,quality=q,**({'method':6} if fmt=='WEBP' else {'optimize':True}))
+                      data=out.getvalue()
+                  if len(data)<old:
+                      p.write_bytes(data); changed+=1
+              except Exception as e:
+                  print(p,e)
+              after+=p.stat().st_size
+          print(f'Files: {len(paths)}, changed: {changed}, before: {before}, after: {after}, saving: {100*(before-after)/max(before,1):.2f}%')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artists vinyl '*.jpg'
+          git diff --cached --quiet || (git commit -m "Optimize photo compression" && git push)
