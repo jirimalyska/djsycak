@@ -1,0 +1,57 @@
+name: Restore portraits
+on:
+  push:
+    paths: ['.github/workflows/restore-portraits.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: pip install pillow
+      - run: |
+          git fetch origin backup-before-seo-v131 backup-2026-12-11-before-compression-v120
+          python - <<'PY'
+          import json,subprocess,io
+          from pathlib import Path
+          from PIL import Image,ImageOps
+          p=Path('artists/credits.json')
+          entries=json.loads(p.read_text())
+          seen={x['file'] for x in entries}
+          old=json.loads(subprocess.check_output(['git','show','origin/backup-before-seo-v131:artists/credits.json']))
+          excluded={x.casefold() for x in json.loads(Path('artists/import-excluded.json').read_text())}
+          for x in old:
+              name=x['file']
+              if name in seen or x['name'].casefold() in excluded: continue
+              f=Path('artists')/name
+              for branch in ['backup-before-seo-v131','backup-2026-12-11-before-compression-v120']:
+                  try:
+                      data=subprocess.check_output(['git','show','origin/'+branch+':'+str(f)],stderr=subprocess.DEVNULL)
+                      with Image.open(io.BytesIO(data)) as im:
+                          im.verify()
+                      f.write_bytes(data)
+                      break
+                  except Exception: continue
+              if not f.is_file():
+                  print('Excluded:',name)
+                  continue
+              m=Path('mobile/artists')/name
+              with Image.open(f) as im:
+                  im=ImageOps.exif_transpose(im)
+                  im.thumbnail((300,300))
+                  m.parent.mkdir(parents=True,exist_ok=True)
+                  im.save(m,format='WEBP',quality=72)
+              entries.append(x)
+              seen.add(name)
+              print('Restored:',name)
+          p.write_text(json.dumps(entries,ensure_ascii=False,indent=2)+'\n')
+          print('Total:',len(entries))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artists mobile/artists
+          git diff --cached --quiet || (git commit -m "Restore available missing portraits" && git pull --rebase origin main && git push origin main)
