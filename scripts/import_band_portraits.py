@@ -9,7 +9,11 @@ names=['Axl Rose','Jon Bon Jovi','Steven Tyler','Mick Jagger','Bono','Dave Gahan
 def api(url,**kw):
  r=s.get(url,params=kw,timeout=30);r.raise_for_status();return r.json()
 def clean(v):return html.unescape(re.sub('<[^>]+>','',v)).strip()
+excluded={x.casefold() for x in json.loads((root/'import-excluded.json').read_text())}
 for name in names:
+ if name.casefold() in excluded:
+  print('EXCLUDED',name,flush=True)
+  continue
  try:
   file=name+'.webp'
   if any(x['file']==file for x in credits):continue
