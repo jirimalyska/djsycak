@@ -1,0 +1,18 @@
+name: Lighthouse mobile audit
+on:
+  push:
+    paths: ['.github/workflows/lighthouse-mobile.yml']
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          npm install lighthouse
+          export CHROME_PATH="$(which google-chrome || which chromium)"
+          npx lighthouse https://jirimalyska.github.io/djsycak/ --only-categories=performance --output=json --output-path=report.json --chrome-flags="--headless --no-sandbox"
+          node -e 'const r=require("./report.json");console.log(JSON.stringify({url:r.finalDisplayedUrl,score:r.categories.performance.score,config:r.configSettings,metrics:Object.fromEntries(["first-contentful-paint","largest-contentful-paint","speed-index","total-blocking-time","cumulative-layout-shift","server-response-time","interactive"].map(k=>[k,r.audits[k]?.displayValue])),opportunities:Object.values(r.audits).filter(a=>a.details?.overallSavingsMs>0).map(a=>({title:a.title,savings:a.details.overallSavingsMs}))},null,2))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-mobile-report
+          path: report.json
