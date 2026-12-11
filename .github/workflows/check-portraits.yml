@@ -1,0 +1,43 @@
+name: Validate portraits
+on:
+  push:
+    paths: ['.github/workflows/check-portraits.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image,ImageOps
+          p=Path('artists/credits.json')
+          entries=json.loads(p.read_text())
+          valid=[]
+          for x in entries:
+              f=Path('artists')/x['file']
+              m=Path('mobile/artists')/x['file']
+              if not f.is_file():
+                  print('Missing original, excluded:',f)
+                  continue
+              if not m.is_file():
+                  m.parent.mkdir(parents=True,exist_ok=True)
+                  with Image.open(f) as im:
+                      im=ImageOps.exif_transpose(im)
+                      im.thumbnail((300,300))
+                      im.save(m,format='WEBP',quality=72)
+                  print('Restored mobile:',m)
+              valid.append(x)
+          if len(valid)!=len(entries):
+              p.write_text(json.dumps(valid,ensure_ascii=False,indent=2))
+          print('Valid portraits:',len(valid))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artists/credits.json mobile/artists
+          git diff --cached --quiet || (git commit -m "Repair portrait manifest and mobile assets" && git pull --rebase origin main && git push origin main)
