@@ -4134,5 +4134,148 @@
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
     "needs_identity_review": true,
     "peak_year": 1966
+  },
+  {
+    "name": "Karel Plíhal",
+    "file": "Karel Plíhal.webp",
+    "author": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karel_Pl%C3%ADhal_2018.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1986
+  },
+  {
+    "name": "Wabi Daněk",
+    "file": "Wabi Daněk.webp",
+    "author": "Palickap",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wabi_Dan%C4%9Bk.JPG",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1986
+  },
+  {
+    "name": "Jan Nedvěd",
+    "file": "Jan Nedvěd.webp",
+    "author": "ttgaba",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:HonzaNedved.JPG",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1986
+  },
+  {
+    "name": "Radůza",
+    "file": "Radůza.webp",
+    "author": "Lasy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raduza_in_Adamov_(2016,_cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 2005
+  },
+  {
+    "name": "Pavel Sedláček",
+    "file": "Pavel Sedláček.webp",
+    "author": "Helena Melezínková",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pavel_Sdl%C3%A1%C4%8Dek.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1966
+  },
+  {
+    "name": "Karel Kryl",
+    "file": "Karel Kryl.webp",
+    "author": "Josef Karas - dědička povolila volné šíření fotografie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karel_Kryl_v_roce_1990.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1966
+  },
+  {
+    "name": "Vladimír Merta",
+    "file": "Vladimír Merta.webp",
+    "author": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladim%C3%ADr_Merta_(2017).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1976
+  },
+  {
+    "name": "Michael Kocáb",
+    "file": "Michael Kocáb.webp",
+    "author": "Ben Skála, Benfoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Demonstrace-proti-vl%C3%A1d%C4%9B-s-podporou-komunist%C5%AF-Brno-%C4%8Derven2018n_crop0.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1986
+  },
+  {
+    "name": "Aleš Brichta",
+    "file": "Aleš Brichta.webp",
+    "author": "Pastorius",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ales_Brichta.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 1996
+  },
+  {
+    "name": "Martin Chodúr",
+    "file": "Martin Chodúr.webp",
+    "author": "copyright holder: Martin Chodúr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Chod%C3%BAr_s_baskytarou_(2020).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 2005
+  },
+  {
+    "name": "Michal Horák",
+    "file": "Michal Horák.webp",
+    "author": "Horajs 99",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michal_Horak.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 2018
+  },
+  {
+    "name": "Peter Cmorik",
+    "file": "Peter Cmorik.webp",
+    "author": "Moja prezidentka Iveta Radičová",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Cmorik.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 2005
+  },
+  {
+    "name": "Miroslav Šmajda",
+    "file": "Miroslav Šmajda.webp",
+    "author": "Call2nigma",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Miro_Smajda_2024b.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true,
+    "peak_year": 2005
   }
 ]
