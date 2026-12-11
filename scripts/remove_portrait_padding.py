@@ -14,14 +14,14 @@ for entry in credits:
     w,h=im.size
     if w!=h: continue
     pix=im.load()
-    def dark(x,y): return max(abs(v-18) for v in pix[x,y])<=12
-    def col(x): return sum(dark(x,y) for y in range(h))/h>=.98
-    def row(y): return sum(dark(x,y) for x in range(w))/w>=.98
+    def dark(x,y): return max(abs(v-18) for v in pix[x,y])<=20
+    def col(x): return sum(dark(x,y) for y in range(h))/h>=.95
+    def row(y): return sum(dark(x,y) for x in range(w))/w>=.95
     l,t,r,b=0,0,w,h
-    while l<w//3 and col(l): l+=1
-    while r>w*2//3 and col(r-1): r-=1
-    while t<h//3 and row(t): t+=1
-    while b>h*2//3 and row(b-1): b-=1
+    while l<w*49//100 and col(l): l+=1
+    while r>w*51//100 and col(r-1): r-=1
+    while t<h*49//100 and row(t): t+=1
+    while b>h*51//100 and row(b-1): b-=1
     # Padding is symmetric and only on one axis.
     if min(l,w-r)>=2 and abs(l-(w-r))<=8 and l+r-w<=8:
         box=(l,0,r,h)
