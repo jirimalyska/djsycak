@@ -45,27 +45,3 @@ for name in names:
  except Exception as e:print('SKIPPED',name,str(e),flush=True)
  time.sleep(1)
 (root/'credits.json').write_text(json.dumps(credits,ensure_ascii=False,indent=2)+'\n')
-,'',name) if lang!='en' else name
-   p=api('https://'+lang+'.wikipedia.org/w/api.php',action='query',format='json',titles=title,redirects=1,prop='pageimages|pageprops',piprop='name')
-   page=next(iter(p['query']['pages'].values()))
-   if page.get('pageimage') and 'disambiguation' not in page.get('pageprops',{}):break
-  if 'disambiguation' in page.get('pageprops',{}) or not page.get('pageimage'):raise ValueError('no unambiguous portrait')
-  title='File:'+page['pageimage']
-  q=api('https://commons.wikimedia.org/w/api.php',action='query',format='json',titles=title,prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=600)
-  info=next(iter(q['query']['pages'].values()))['imageinfo'][0]
-  m=info['extmetadata']
-  get=lambda k:clean(m.get(k,{}).get('value',''))
-  lic=get('LicenseShortName');url=get('LicenseUrl');author=get('Artist')
-  if not re.fullmatch(r'CC BY(?:-SA)? [234]\.0|CC0|Public domain',lic,re.I) or not author:raise ValueError('license '+lic)
-  if not url and lic.lower()=='public domain':url='https://creativecommons.org/publicdomain/mark/1.0/'
-  if not url.startswith('https://'):raise ValueError('license URL')
-  if get('Restrictions'):raise ValueError('restrictions '+get('Restrictions'))
-  res=s.get(info.get('thumburl',info['url']),timeout=45);res.raise_for_status()
-  im=Image.open(BytesIO(res.content)).convert('RGB')
-  im=ImageOps.pad(im,(400,400),color=(18,18,18),centering=(.5,.5))
-  im.save(root/file,'WEBP',quality=84)
-  credits.append(dict(name=name,file=file,author=author,license=lic,license_url=url,source=info['descriptionurl'],changes='Full image fitted into square, resized, WebP; grayscale on website',needs_identity_review=True,peak_year=peak_years[name]))
-  print('ADDED',name,flush=True)
- except Exception as e:print('SKIPPED',name,str(e),flush=True)
- time.sleep(1)
-(root/'credits.json').write_text(json.dumps(credits,ensure_ascii=False,indent=2)+'\n')
