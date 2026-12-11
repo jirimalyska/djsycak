@@ -1,0 +1,25 @@
+name: Mobile audio
+on:
+  push:
+    paths: ['.github/workflows/mobile-audio.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p audio-mobile
+          for f in plattenberg-peter-bengtsson-90s-eurodance-231592.mp3 grand_project-road-to-nowhere_medium-1-188063.mp3 arnaud136-eurodance-1mp3-353346.mp3; do
+            duration=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$f")
+            half=$(awk -v d="$duration" 'BEGIN{printf "%.3f",d/2}')
+            fade=$(awk -v d="$half" 'BEGIN{printf "%.3f",d-3}')
+            ffmpeg -y -i "$f" -t "$half" -af "afade=t=out:st=$fade:d=3" -map_metadata -1 -c:a libmp3lame -b:a 96k -ac 2 "audio-mobile/$f"
+            wc -c "$f" "audio-mobile/$f"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio-mobile
+          git diff --cached --quiet || (git commit -m "Add mobile audio previews" && git pull --rebase origin main && git push origin main)
