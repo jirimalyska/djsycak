@@ -21,7 +21,10 @@ for name in names:
   if any(x['file']==file for x in credits):continue
   page={}
   for lang in ['cs','sk','en']:
-   title=re.sub(r' \\((?:Czech singer|singer|musician|band)\\)
+   title=name.split(' (')[0] if lang!='en' else name
+   p=api('https://'+lang+'.wikipedia.org/w/api.php',action='query',format='json',titles=title,redirects=1,prop='pageimages|pageprops',piprop='name')
+   page=next(iter(p['query']['pages'].values()))
+   if page.get('pageimage') and 'disambiguation' not in page.get('pageprops',{}):break
   if 'disambiguation' in page.get('pageprops',{}) or not page.get('pageimage'):raise ValueError('no unambiguous portrait')
   title='File:'+page['pageimage']
   q=api('https://commons.wikimedia.org/w/api.php',action='query',format='json',titles=title,prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=600)
