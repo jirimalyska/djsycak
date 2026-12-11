@@ -1,0 +1,22 @@
+name: Web audio optimization
+on:
+  push:
+    paths: ['.github/workflows/web-audio.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p audio-web
+          for f in plattenberg-peter-bengtsson-90s-eurodance-231592.mp3 grand_project-road-to-nowhere_medium-1-188063.mp3 arnaud136-eurodance-1mp3-353346.mp3; do
+            ffmpeg -y -i "$f" -map 0:a:0 -map_metadata -1 -c:a libmp3lame -b:a 128k -ac 2 "audio-web/$f"
+            wc -c "$f" "audio-web/$f"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio-web
+          git diff --cached --quiet || (git commit -m "Add optimized web audio" && git pull --rebase origin main && git push origin main)
