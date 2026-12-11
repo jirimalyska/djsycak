@@ -16,7 +16,7 @@ jobs:
           mkdir -p media
           curl -fL --retry 2 -A 'Mozilla/5.0' 'https://www.pexels.com/download/video/4043986/' -o /tmp/demo.mp4
           ffprobe -v error /tmp/demo.mp4
-          ffmpeg -y -i /tmp/demo.mp4 -an -vf 'scale=1280:-2' -c:v libx264 -crf 24 -movflags +faststart media/live-demo.mp4
+          ffmpeg -y -i /tmp/demo.mp4 -stream_loop -1 -i plattenberg-peter-bengtsson-90s-eurodance-231592.mp3 -map 0:v:0 -map 1:a:0 -shortest -c:a aac -b:a 128k -vf 'scale=1280:-2' -c:v libx264 -crf 24 -movflags +faststart media/live-demo.mp4
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add media/live-demo.mp4
