@@ -1208,5 +1208,265 @@
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.48932676518883417,
     "needs_identity_review": true
+  },
+  {
+    "name": "Axl Rose",
+    "file": "Axl Rose.webp",
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Glasto2023_(239_of_468)_(53009325175)_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Jon Bon Jovi",
+    "file": "Jon Bon Jovi.webp",
+    "author": "Laurent Fox--HUD",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jon_Bon_Jovi_at_Health_Datapalooza_Event.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Steven Tyler",
+    "file": "Steven Tyler.webp",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steven_Tyler_by_Gage_Skidmore_3.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Mick Jagger",
+    "file": "Mick Jagger.webp",
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Bono",
+    "file": "Bono.webp",
+    "author": "Daniel Hazard",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Dave Gahan",
+    "file": "Dave Gahan.webp",
+    "author": "Depeche Mode",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dave_Gahan_Oct_4_2022_(1)_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Kurt Cobain",
+    "file": "Kurt Cobain.webp",
+    "author": "P.B. Rage from USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "James Hetfield",
+    "file": "James Hetfield.webp",
+    "author": "4TheWynne",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Hetfield_2025_Marvel_Stadium_(8).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Brian Johnson",
+    "file": "Brian Johnson.webp",
+    "author": "Jaguar MENA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar%27s_%27Perfect_Ten%27_-_Most_important_and_iconic_Jaguar_cars_(-2022464677).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Anthony Kiedis",
+    "file": "Anthony Kiedis.webp",
+    "author": "Hel Davies from United Kingdom",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anthony_Kiedis_2022.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Dolores O’Riordan",
+    "file": "Dolores O’Riordan.webp",
+    "author": "Bart Notermans from Rotterdam, The Netherlands",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolores_O%27Riordan_2016_(cropped).jpeg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Marie Fredriksson",
+    "file": "Marie Fredriksson.webp",
+    "author": "Karin Törnblom",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roxette_2014-04-08_002_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Gwen Stefani",
+    "file": "Gwen Stefani.webp",
+    "author": "Pete Souza",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_(cropped)_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Debbie Harry",
+    "file": "Debbie Harry.webp",
+    "author": "The Heart Truth",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Debbie_Harry.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Agnetha Fältskog",
+    "file": "Agnetha Fältskog.webp",
+    "author": "Stockholm Pride",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agnetha_F%C3%A4ltskog_2013-07-22_002_(cropped).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Anni-Frid Lyngstad",
+    "file": "Anni-Frid Lyngstad.webp",
+    "author": "Frankie Fouganthin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anni-Frid_Lyngstad_May_2013.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Petr Janda (musician)",
+    "file": "Petr Janda (musician).webp",
+    "author": "Bojars",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_janda.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "David Koller",
+    "file": "David Koller.webp",
+    "author": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Koller_2019.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Josef Vojtek",
+    "file": "Josef Vojtek.webp",
+    "author": "Roman Kudláček",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Josef_Vojtek_-_Kab%C3%A1t.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Lou Fanánek Hagen",
+    "file": "Lou Fanánek Hagen.webp",
+    "author": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lou_Fan%C3%A1nek_Hagen_2019.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Michal Hrůza",
+    "file": "Michal Hrůza.webp",
+    "author": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michal_Hr%C5%AFza_2021.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Matěj Ruppert",
+    "file": "Matěj Ruppert.webp",
+    "author": "Radim Holiš",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monkey_Business_ve_Vala%C5%A1sk%C3%A9m_Mezi%C5%99%C3%AD%C4%8D%C3%AD_2019_(43).jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Jožo Ráž",
+    "file": "Jožo Ráž.webp",
+    "author": "Bratislavská župa from Bratislava, Slovakia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jozo_Raz_2016-01_Kristalove_kridlo_2015_b_crop.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Vašo Patejdl",
+    "file": "Vašo Patejdl.webp",
+    "author": "Jaro Nemčok",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20070428_221002_Vaso_Patejdl.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Janko Lehotský",
+    "file": "Janko Lehotský.webp",
+    "author": "Pavol Frešo",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J%C3%A1n_Lehotsk%C3%BD,_2016.jpg",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Zuzana Smatanová",
+    "file": "Zuzana Smatanová.webp",
+    "author": "Bojars",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smatanova_crop1.JPG",
+    "changes": "Square crop, resized, WebP; grayscale on website",
+    "needs_identity_review": true
   }
 ]
