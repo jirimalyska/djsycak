@@ -1340,16 +1340,6 @@
     "needs_identity_review": true
   },
   {
-    "name": "Debbie Harry",
-    "file": "Debbie Harry.webp",
-    "author": "The Heart Truth",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Debbie_Harry.jpg",
-    "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
     "name": "Agnetha Fältskog",
     "file": "Agnetha Fältskog.webp",
     "author": "Stockholm Pride",
