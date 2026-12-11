@@ -4506,5 +4506,16 @@
     "needs_identity_review": true,
     "personality_notice": "personality",
     "peak_year": 1976
+  },
+  {
+    "name": "Kabát (band)",
+    "file": "Kabat-concert-2017.webp",
+    "author": "Michal Lenc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kabát_Praha_2017_07.jpg",
+    "changes": "Resized, WebP; grayscale and crop on website",
+    "peak_year": 2005,
+    "needs_identity_review": false
   }
 ]
