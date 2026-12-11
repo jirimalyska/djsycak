@@ -20,3 +20,5 @@ jobs:
           git diff --cached --quiet || (git commit -m "Remove artificial portrait padding" && git push)
 
 # Second pass for remaining padded portraits
+
+# Scan all portraits, including previously cropped images
