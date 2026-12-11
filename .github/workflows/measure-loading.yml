@@ -10,6 +10,7 @@ jobs:
   measure:
     runs-on: ubuntu-24.04
     steps:
+      - run: sleep 90
       - run: npm install playwright
       - run: |
           for f in /etc/apt/sources.list.d/*; do
@@ -22,14 +23,14 @@ jobs:
           node <<'JS'
           const {chromium}=require('playwright');
           (async()=>{const browser=await chromium.launch({headless:true});try{
-          for(const mobile of [false,true]){
+          for(const speed of [0,5,2,1]){const mobile=speed>0;
           const ctx=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
           const page=await ctx.newPage();
-          if(mobile){const cdp=await ctx.newCDPSession(page);await cdp.send('Network.enable');await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:80,downloadThroughput:625000,uploadThroughput:125000});}
+          if(mobile){const cdp=await ctx.newCDPSession(page);await cdp.send('Network.enable');await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:80,downloadThroughput:speed*125000,uploadThroughput:125000});}
           for(let i=0;i<2;i++){
-          await page.goto('https://jirimalyska.github.io/djsycak/?measure=126',{waitUntil:'domcontentloaded'});
+          await page.goto('https://jirimalyska.github.io/djsycak/?measure=127',{waitUntil:'domcontentloaded'});
           await page.waitForFunction(()=>window.heroRevealed===true,{timeout:120000});
-          console.log(JSON.stringify(await page.evaluate(()=>({version:document.querySelector('.djfooter')?.innerText.match(/Verze webu [\d.]+/)?.[0],ms:performance.getEntriesByName('site-ready')[0]?.startTime??performance.now(),resources:performance.getEntriesByType('resource').filter(r=>r.transferSize>0).sort((a,b)=>b.responseEnd-a.responseEnd).slice(0,12).map(r=>({name:r.name.split('/').pop(),ms:Math.round(r.responseEnd),bytes:r.transferSize})),portraits:[...document.querySelectorAll('#artistGrid img')].filter(i=>i.complete&&i.naturalWidth).length,albums:[...document.querySelectorAll('#vinylTrack .vinylgroup:first-child img')].filter(i=>i.complete&&i.naturalWidth).length,bytes:performance.getEntriesByType('resource').reduce((s,r)=>s+r.transferSize,0)})),null,2),mobile?'mobile 5 Mbps':'desktop',i?'warm':'cold');
+          console.log(JSON.stringify(await page.evaluate(()=>({version:document.querySelector('.djfooter')?.innerText.match(/Verze webu [\d.]+/)?.[0],ms:performance.getEntriesByName('site-ready')[0]?.startTime??performance.now(),navigation:(()=>{const n=performance.getEntriesByType('navigation')[0];return {dns:n.domainLookupEnd-n.domainLookupStart,connect:n.connectEnd-n.connectStart,ttfb:n.responseStart,htmlEnd:n.responseEnd,dom:n.domContentLoadedEventEnd}})(),paint:performance.getEntriesByType('paint').map(p=>({name:p.name,ms:p.startTime})),resources:performance.getEntriesByType('resource').filter(r=>r.transferSize>0).sort((a,b)=>b.responseEnd-a.responseEnd).slice(0,12).map(r=>({name:r.name.split('/').pop(),ms:Math.round(r.responseEnd),bytes:r.transferSize})),portraits:[...document.querySelectorAll('#artistGrid img')].filter(i=>i.complete&&i.naturalWidth).length,albums:[...document.querySelectorAll('#vinylTrack .vinylgroup:first-child img')].filter(i=>i.complete&&i.naturalWidth).length,bytes:performance.getEntriesByType('resource').reduce((s,r)=>s+r.transferSize,0)})),null,2),mobile?'mobile '+speed+' Mbps':'desktop',i?'warm':'cold');
           }await ctx.close();}
           }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
           JS
