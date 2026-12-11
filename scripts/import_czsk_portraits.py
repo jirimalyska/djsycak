@@ -27,6 +27,15 @@ for name in names:
    page=next(iter(p['query']['pages'].values()))
    if page.get('pageimage') and 'disambiguation' not in page.get('pageprops',{}):break
   if 'disambiguation' in page.get('pageprops',{}) or not page.get('pageimage'):
+   for lang in ['cs','sk','en']:
+    query=name.split(' (')[0]
+    q=api('https://'+lang+'.wikipedia.org/w/api.php',action='query',format='json',generator='search',gsrsearch=query,gsrlimit=5,prop='pageimages|pageprops',piprop='name')
+    for candidate in q.get('query',{}).get('pages',{}).values():
+     if candidate.get('title','').split(' (')[0].casefold()==query.casefold() and candidate.get('pageimage') and 'disambiguation' not in candidate.get('pageprops',{}):
+      page=candidate
+      break
+    if page.get('pageimage') and 'disambiguation' not in page.get('pageprops',{}):break
+  if 'disambiguation' in page.get('pageprops',{}) or not page.get('pageimage'):
    print('REVIEW SEARCH',name,flush=True)
    review.append(dict(name=name,peak_year=peak_years[name],reason='No unambiguous lead image; manual Commons search needed'))
    continue
@@ -40,17 +49,12 @@ for name in names:
   if not url and lic.lower()=='public domain':url='https://creativecommons.org/publicdomain/mark/1.0/'
   if not url.startswith('https://'):raise ValueError('license URL')
   restriction=get('Restrictions')
-  if restriction:
-   if restriction.casefold()=='personality':
-    print('REVIEW PERSONALITY',name,info['descriptionurl'],flush=True)
-    review.append(dict(name=name,source=info['descriptionurl'],author=author,license=lic,license_url=url,peak_year=peak_years[name],restriction=restriction))
-    continue
-   raise ValueError('restrictions '+restriction)
+  if restriction and restriction.casefold()!='personality':raise ValueError('restrictions '+restriction)
   res=s.get(info.get('thumburl',info['url']),timeout=45);res.raise_for_status()
   im=Image.open(BytesIO(res.content)).convert('RGB')
   im=ImageOps.pad(im,(400,400),color=(18,18,18),centering=(.5,.5))
   im.save(root/file,'WEBP',quality=84)
-  credits.append(dict(name=name,file=file,author=author,license=lic,license_url=url,source=info['descriptionurl'],changes='Full image fitted into square, resized, WebP; grayscale on website',needs_identity_review=True,peak_year=peak_years[name]))
+  credits.append(dict(name=name,file=file,author=author,license=lic,license_url=url,source=info['descriptionurl'],changes='Full image fitted into square, resized, WebP; grayscale on website',needs_identity_review=True,personality_notice=restriction,peak_year=peak_years[name]))
   print('ADDED',name,flush=True)
  except Exception as e:print('SKIPPED',name,str(e),flush=True)
  time.sleep(1)
