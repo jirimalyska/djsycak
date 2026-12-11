@@ -1460,16 +1460,6 @@
     "needs_identity_review": true
   },
   {
-    "name": "Carl Cox",
-    "file": "Carl Cox.webp",
-    "author": "Sergey Kozak",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Carl_Cox_@_ADE_2012.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
     "name": "Paul van Dyk",
     "file": "Paul van Dyk.webp",
     "author": "Christoph Köstlin",
@@ -1490,72 +1480,12 @@
     "needs_identity_review": true
   },
   {
-    "name": "John Digweed",
-    "file": "John Digweed.webp",
-    "author": "Peter Chiapperino a concert photographer known as Photocyclone in Honolulu, Hawaii.",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Digweed.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Jeff Mills",
-    "file": "Jeff Mills.webp",
-    "author": "Basic Sounds",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Jeff_Mills_2010.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Laurent Garnier",
-    "file": "Laurent Garnier.webp",
-    "author": "CreateurAstucieux",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Laurent_Garnier_en_2026.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Sven Väth",
-    "file": "Sven Väth.webp",
-    "author": "SvenVaeth",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A4th_0047.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
     "name": "Ferry Corsten",
     "file": "Ferry Corsten.webp",
     "author": "Rudgrcom",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:DJ_Ferry_Corsten_performing_at_Gouryella_show_in_2025.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Markus Schulz",
-    "file": "Markus Schulz.webp",
-    "author": "Tony Nungaray",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Markus_schulz_sutra_oc.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Above & Beyond (band)",
-    "file": "Above & Beyond (band).webp",
-    "author": "Anjunabeats",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Above_%26_Beyond_2011.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
     "needs_identity_review": true
   },
@@ -1650,32 +1580,12 @@
     "needs_identity_review": true
   },
   {
-    "name": "Don Diablo",
-    "file": "Don Diablo.webp",
-    "author": "Jessey Hexagon",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Don_Diablo_2022-1_(cropped).jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
     "name": "Nicky Romero",
     "file": "Nicky Romero.webp",
     "author": "NoFameAgency",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Nicky_Romero_Nofame.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "KSHMR",
-    "file": "KSHMR.webp",
-    "author": "MR.BLACK",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:KSHMR_Black_Sheep_Festival_Croatia_2019.png",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
     "needs_identity_review": true
   },
@@ -1706,66 +1616,6 @@
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Purple_Disco_Machine_2018.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Charlotte de Witte",
-    "file": "Charlotte de Witte.webp",
-    "author": "Alan Overbeek",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Charlotte_de_witte-1513626416.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Amelie Lens",
-    "file": "Amelie Lens.webp",
-    "author": "Rayukk",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Amelie_Lens_06_2022.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Nina Kraviz",
-    "file": "Nina Kraviz.webp",
-    "author": "Alec Luhn at flickr",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nina_Kraviz,_2012.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Boris Brejcha",
-    "file": "Boris Brejcha.webp",
-    "author": "Gauvain",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Boris_brejcha_2017_03_12.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Adam Beyer",
-    "file": "Adam Beyer.webp",
-    "author": "Dave Walker from Royal Oak, MI, USA",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Adam_Beyer_(3559941164).jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Reinier Zonneveld",
-    "file": "Reinier Zonneveld.webp",
-    "author": "Bigmanjacob1",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:RZ_DJMAG2.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
     "needs_identity_review": true
   },
@@ -1820,56 +1670,6 @@
     "needs_identity_review": true
   },
   {
-    "name": "Blasterjaxx",
-    "file": "Blasterjaxx.webp",
-    "author": "swimfinfan",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Blasterjaxx_at_Spring_Awakening.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Kaskade",
-    "file": "Kaskade.webp",
-    "author": "Collision Conf",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kaskade_(34323227671)_(cropped).jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Porter Robinson",
-    "file": "Porter Robinson.webp",
-    "author": "Chan4est",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Porter_Robinson_SMILE!_-D_listening_party_(cropped).png",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Madeon",
-    "file": "Madeon.webp",
-    "author": "Chan4est",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Madeon-portland-victory-live-vip-qa.png",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Illenium",
-    "file": "Illenium.webp",
-    "author": "sm_1992",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:ILLENIUM_In_Las_Vegas_(cropped).png",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
     "name": "Diplo",
     "file": "Diplo.webp",
     "author": "mtheory LLC",
@@ -1906,26 +1706,6 @@
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Chainsmokers_2024_(cropped)_3.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "R3hab",
-    "file": "R3hab.webp",
-    "author": "Wingolinek",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:R3HAB_BTS.jpg",
-    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
-  },
-  {
-    "name": "Laidback Luke",
-    "file": "Laidback Luke.webp",
-    "author": "Unknown authorUnknown author",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Laidback_Luke_-_1_-_NF2762.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
     "needs_identity_review": true
   }
