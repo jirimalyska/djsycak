@@ -1458,5 +1458,475 @@
     "source": "https://commons.wikimedia.org/wiki/File:Smatanova_crop1.JPG",
     "changes": "Square crop, resized, WebP; grayscale on website",
     "needs_identity_review": true
+  },
+  {
+    "name": "Carl Cox",
+    "file": "Carl Cox.webp",
+    "author": "Sergey Kozak",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carl_Cox_@_ADE_2012.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Paul van Dyk",
+    "file": "Paul van Dyk.webp",
+    "author": "Christoph Köstlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_van_Dyk_2022_(3x4_cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Paul Oakenfold",
+    "file": "Paul Oakenfold.webp",
+    "author": "Tony Nungaray",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Oakenfold.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "John Digweed",
+    "file": "John Digweed.webp",
+    "author": "Peter Chiapperino a concert photographer known as Photocyclone in Honolulu, Hawaii.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Digweed.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Jeff Mills",
+    "file": "Jeff Mills.webp",
+    "author": "Basic Sounds",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeff_Mills_2010.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Laurent Garnier",
+    "file": "Laurent Garnier.webp",
+    "author": "CreateurAstucieux",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laurent_Garnier_en_2026.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Sven Väth",
+    "file": "Sven Väth.webp",
+    "author": "SvenVaeth",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A4th_0047.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Ferry Corsten",
+    "file": "Ferry Corsten.webp",
+    "author": "Rudgrcom",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DJ_Ferry_Corsten_performing_at_Gouryella_show_in_2025.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Markus Schulz",
+    "file": "Markus Schulz.webp",
+    "author": "Tony Nungaray",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Markus_schulz_sutra_oc.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Above & Beyond (band)",
+    "file": "Above & Beyond (band).webp",
+    "author": "Anjunabeats",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Above_%26_Beyond_2011.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Hardwell",
+    "file": "Hardwell.webp",
+    "author": "Rudgrcom",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DJ_Hardwell_performing_at_Parookaville_2024.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Martin Solveig",
+    "file": "Martin Solveig.webp",
+    "author": "TCJ",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MartinSolveig.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Afrojack",
+    "file": "Afrojack.webp",
+    "author": "Amnesia Ibiza",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Afrojack_2012.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Steve Aoki",
+    "file": "Steve Aoki.webp",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve_Aoki_by_Gage_Skidmore.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Dimitri Vegas & Like Mike",
+    "file": "Dimitri Vegas & Like Mike.webp",
+    "author": "Roberto Castaño for Ushuaïa Ibiza",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20220615_Ushuaia_Tomorrowland_Opening_0004_2048x1365px.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Alesso",
+    "file": "Alesso.webp",
+    "author": "David Bell Def Jam",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alesso_profile.png",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Skrillex",
+    "file": "Skrillex.webp",
+    "author": "Carl Pocket",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_(cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Deadmau5",
+    "file": "Deadmau5.webp",
+    "author": "GoatLordServant",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deadmau5_Belknap_Park_2023_(cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Alan Walker (music producer)",
+    "file": "Alan Walker (music producer).webp",
+    "author": "AMERICAN PATRIOT NEWS",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alan_Walker_visits_Spangdahlem.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Don Diablo",
+    "file": "Don Diablo.webp",
+    "author": "Jessey Hexagon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Don_Diablo_2022-1_(cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Nicky Romero",
+    "file": "Nicky Romero.webp",
+    "author": "NoFameAgency",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicky_Romero_Nofame.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "KSHMR",
+    "file": "KSHMR.webp",
+    "author": "MR.BLACK",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KSHMR_Black_Sheep_Festival_Croatia_2019.png",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Robin Schulz",
+    "file": "Robin Schulz.webp",
+    "author": "The Come Up Show",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robin_Schulz_(Veld_2017).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Felix Jaehn",
+    "file": "Felix Jaehn.webp",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1LIVE_Krone_2016_-_1700_-_Roter_Teppich_-_Felix_Jaehn-6370.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Purple Disco Machine",
+    "file": "Purple Disco Machine.webp",
+    "author": "97.8 Dance FM",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Purple_Disco_Machine_2018.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Charlotte de Witte",
+    "file": "Charlotte de Witte.webp",
+    "author": "Alan Overbeek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charlotte_de_witte-1513626416.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Amelie Lens",
+    "file": "Amelie Lens.webp",
+    "author": "Rayukk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amelie_Lens_06_2022.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Nina Kraviz",
+    "file": "Nina Kraviz.webp",
+    "author": "Alec Luhn at flickr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nina_Kraviz,_2012.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Boris Brejcha",
+    "file": "Boris Brejcha.webp",
+    "author": "Gauvain",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boris_brejcha_2017_03_12.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Adam Beyer",
+    "file": "Adam Beyer.webp",
+    "author": "Dave Walker from Royal Oak, MI, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Adam_Beyer_(3559941164).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Reinier Zonneveld",
+    "file": "Reinier Zonneveld.webp",
+    "author": "Bigmanjacob1",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RZ_DJMAG2.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Armand van Helden",
+    "file": "Armand van Helden.webp",
+    "author": "XmixProductionsWiki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:130606_DuckSauce_938.tif",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Benny Benassi",
+    "file": "Benny Benassi.webp",
+    "author": "Benny Benassi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bennyvegas.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Darude",
+    "file": "Darude.webp",
+    "author": "Vass Lauricella",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Darude_photo_in_2015.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Timmy Trumpet",
+    "file": "Timmy Trumpet.webp",
+    "author": "Lennert Kools",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Timmy-Trumpet-WIkipedia.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "W&W",
+    "file": "W&W.webp",
+    "author": "Bulatrus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DJ-duo_W%26W.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Blasterjaxx",
+    "file": "Blasterjaxx.webp",
+    "author": "swimfinfan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blasterjaxx_at_Spring_Awakening.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Kaskade",
+    "file": "Kaskade.webp",
+    "author": "Collision Conf",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaskade_(34323227671)_(cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Porter Robinson",
+    "file": "Porter Robinson.webp",
+    "author": "Chan4est",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porter_Robinson_SMILE!_-D_listening_party_(cropped).png",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Madeon",
+    "file": "Madeon.webp",
+    "author": "Chan4est",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Madeon-portland-victory-live-vip-qa.png",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Illenium",
+    "file": "Illenium.webp",
+    "author": "sm_1992",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ILLENIUM_In_Las_Vegas_(cropped).png",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Diplo",
+    "file": "Diplo.webp",
+    "author": "mtheory LLC",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Diplo_2014_Press_Photo_(cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "DJ Snake",
+    "file": "DJ Snake.webp",
+    "author": "Arno Partissimo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DJS-Presskit05_(cropped).jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Major Lazer",
+    "file": "Major Lazer.webp",
+    "author": "Kim Metso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Diplo_and_Walshy_Fire_of_Major_Lazer_@_Flow_2015.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "The Chainsmokers",
+    "file": "The Chainsmokers.webp",
+    "author": "TechCrunch",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Chainsmokers_2024_(cropped)_3.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "R3hab",
+    "file": "R3hab.webp",
+    "author": "Wingolinek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:R3HAB_BTS.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
+  },
+  {
+    "name": "Laidback Luke",
+    "file": "Laidback Luke.webp",
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laidback_Luke_-_1_-_NF2762.jpg",
+    "changes": "Full image fitted into square, resized, WebP; grayscale on website",
+    "needs_identity_review": true
   }
 ]
