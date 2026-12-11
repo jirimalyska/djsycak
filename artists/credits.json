@@ -8,7 +8,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:K_GOTT_PRAHA_2016.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.575,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Lucie (band)",
@@ -19,7 +20,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Lucie_(2014).JPG",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 6,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Michal David",
@@ -30,7 +32,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:DavidMic.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.15673289183222958,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Ewa Farna",
@@ -41,7 +44,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Ewa_Farna_2017_(cropped_background).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.6053240740740741,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Lucie Bílá",
@@ -52,7 +56,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Lucie_B%C3%ADl%C3%A1_2017.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.44339622641509435,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Waldemar Matuška",
@@ -63,7 +68,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Oleg_Homola_Waldemar_Matuska_1980title.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.5041666666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Jiří Schelinger",
@@ -74,7 +80,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Ji%C5%99%C3%AD_Schelinger_(9).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.662621359223301,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Petr Muk",
@@ -85,7 +92,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Petr_Muk_2009.JPG",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.20520833333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Iveta Bartošová",
@@ -96,7 +104,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:IBartosova_20.9.2008.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.36081242532855434,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Kryštof (band)",
@@ -107,7 +116,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Immunology_live_1998.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Mirai (band)",
@@ -118,7 +128,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:TSURUKAME_Minatomirai.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Chinaski (band)",
@@ -129,7 +140,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:StepanSkoch.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Olympic (band)",
@@ -140,7 +152,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Olympic_-_%C5%98%C3%AD%C4%8Dany_2021.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 5,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Miroslav Žbirka",
@@ -151,7 +164,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Miroslav_%C5%BDbirka_2018.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.6864583333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Elán (band)",
@@ -162,7 +176,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:El%C3%A1n_2026.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 9,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Richard Müller (singer)",
@@ -173,7 +188,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Richard_M%C3%BCller_2023-01.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3875,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "No Name (band)",
@@ -184,7 +200,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Two_man_band_in_blackface.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Peter Nagy",
@@ -195,7 +212,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:1956_Wandgem%C3%A4lde,_Mikl%C3%B3s_Gimes,_H%C5%B1v%C3%B6sv%C3%B6lgyistrasse,_2026_Pasar%C3%A9t.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3224043715846995,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Marika Gombitová",
@@ -206,7 +224,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:MG_Luxor_00_crop.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.65,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Team (band)",
@@ -217,7 +236,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bob_Dylan_and_The_Band_-_1974.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Kristína (singer)",
@@ -228,7 +248,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_aktivioslo_-_Slovakia_-_Kristina_Pelakova_(1).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.390625,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Dara Rolins",
@@ -239,7 +260,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dara_Rolins_2013_crop.JPG",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.6958333333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Marta Kubišová",
@@ -250,7 +272,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Marta_Kubi%C5%A1ov%C3%A1_portrait.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.42916666666666664,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Anna K.",
@@ -261,7 +284,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Anna_Migda%C5%82-Mikuli.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.4854368932038835,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Xindl X",
@@ -272,7 +296,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Xindl_X_(1).JPG",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.22604790419161677,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Jelen (band)",
@@ -283,7 +308,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Skupina_Jelen_2018.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 5,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Mandrage",
@@ -294,7 +320,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Mandrage_(Kladno,_Siluety_tour_II).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Slza (band)",
@@ -305,7 +332,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Slza_01.JPG",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Buty",
@@ -316,7 +344,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Attendees_of_Agiri_Festival_11.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Support Lesbiens",
@@ -327,7 +356,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kapela_SL_-_foto.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Dan Bárta",
@@ -338,7 +368,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dan_B%C3%A1rta_2013.JPG",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.415625,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Aneta Langerová",
@@ -349,7 +380,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Aneta_Langerov%C3%A1_(2022).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.4979166666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Michael Jackson",
@@ -360,7 +392,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:MJ3_Full_Length_Portrait_Michael_Jackson_Tribute_Artist.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.18616144975288304,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Madonna",
@@ -371,7 +404,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.21770833333333334,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Whitney Houston",
@@ -382,7 +416,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Depicting_picture_shows_Queen_Whitney_Princess_Elizabeth_the_3rd,_presents_painting_of_motif_portrait_of_Princess_Elizabeth_14th_representing_ancestor_ail_divine_True_deity_living_Christ.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.340625,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Freddie Mercury",
@@ -393,7 +428,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.09375,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "The Beatles",
@@ -404,7 +440,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:The_Beatles_wax_dummes_(2).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 5,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Bee Gees",
@@ -415,7 +452,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bee_Gees_memorial.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Boney M.",
@@ -426,7 +464,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kim_Wilde_and_Her_Band_(14521503596).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Tina Turner",
@@ -437,7 +476,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Tina_Turner.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.4616477272727273,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Cher",
@@ -448,7 +488,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Cher_in_2019_cropped.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.2760416666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Cyndi Lauper",
@@ -459,7 +500,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Glasto24_2806_300624_(2_of_382)_(53837926858)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.159375,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Wham!",
@@ -470,7 +512,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Ben_obrien_wham_city_comedy_performing.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Prince (musician)",
@@ -481,7 +524,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Prince,_20th_century_CE,_Rajasthan._Himachal_State_Museum,_Shimla.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.09405255878284924,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "David Bowie",
@@ -492,7 +536,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.2222222222222222,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Elton John",
@@ -503,7 +548,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.5250569476082004,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Billy Joel",
@@ -514,7 +560,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:BillyJoelHydeP070723_(57_of_112)_(53031688782)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.440625,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Stevie Wonder",
@@ -525,7 +572,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:SWonderBSTHyde060719-72_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3572916666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Lionel Richie",
@@ -536,7 +584,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Lionel_Richie_1984.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.29375,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Phil Collins",
@@ -547,7 +596,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Phil_Collins,_2025_for_%22Eras%22_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.19479166666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Genesis (band)",
@@ -558,7 +608,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:The_Watch_band_2024.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 8,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Roxette",
@@ -569,7 +620,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Roxette_at_the_Beacon,_September_2012.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "A-ha",
@@ -580,7 +632,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:A-haBandMadrid.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Depeche Mode",
@@ -591,7 +644,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Depeche_mode_in_portland_Nov_2023.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 6,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Pet Shop Boys",
@@ -602,7 +656,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Pet_Shop_Boys_interview_2013_still.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Erasure",
@@ -613,7 +668,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Erasure_-_Cambridge_Corn_Exchange_-_September_2007_-_geograph.org.uk_-_3731835.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Sandra (singer)",
@@ -624,7 +680,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Discoteca_%2780_(37600607702).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.16981132075471697,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Kim Wilde",
@@ -635,7 +692,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kim_Wilde_2021_(357).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.20416666666666666,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Samantha Fox",
@@ -646,7 +704,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Samantha_Fox_in_Lombardy_crop.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3333333333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Rick Astley",
@@ -657,7 +716,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Glasto2023_(149_of_468)_(53009108914)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.325,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Kylie Minogue",
@@ -668,7 +728,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kylie_Minogue_01.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.303125,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Backstreet Boys",
@@ -679,7 +740,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 5,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Spice Girls",
@@ -690,7 +752,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Spice_Forever_tribute_band_022.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Britney Spears",
@@ -701,7 +764,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Britney_Spears_2013_(Straighten_Crop).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.4303599374021909,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Christina Aguilera",
@@ -712,7 +776,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Christina_Aguilera_2019_Disney_Legends_Awards_Ceremony_D23_EXPO_2019_(51440742748)_(cropped3).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.47508690614136734,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Shakira",
@@ -723,7 +788,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_03_(cropped)02.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.421875,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Jennifer Lopez",
@@ -734,7 +800,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Jennifer_Lopez_Interview_2019_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.43898305084745765,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Lady Gaga",
@@ -745,7 +812,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_(cropped_5).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.27291666666666664,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Rihanna",
@@ -756,7 +824,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3640552995391705,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Beyoncé",
@@ -767,7 +836,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.26555555555555554,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Katy Perry",
@@ -778,7 +848,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.41458333333333336,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Taylor Swift",
@@ -789,7 +860,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.46041666666666664,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Adele",
@@ -800,7 +872,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.6395833333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Ed Sheeran",
@@ -811,7 +884,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.46136363636363636,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Bruno Mars",
@@ -822,7 +896,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bruno_Mars_b%26w_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.28272251308900526,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Dua Lipa",
@@ -833,7 +908,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.5322916666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Miley Cyrus",
@@ -844,7 +920,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:93.3_FLZ_Jingle_Ball_Tampa_Florida_IMG_6955_(11490119034)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.11458333333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Pink (singer)",
@@ -855,7 +932,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:PinkSpurs160624_(33_of_156)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.428125,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Coldplay",
@@ -866,7 +944,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:ColdplayWembley120925_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Imagine Dragons",
@@ -877,7 +956,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Imagine_Dragons_Bring_Their_Debut_Album_%22Night_Visions%22_to_Walmart_Soundcheck_(8293915999).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Bon Jovi",
@@ -888,7 +968,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bonjoviband2013.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Bryan Adams",
@@ -899,7 +980,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bryan_Adams_2026.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.10166666666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "U2",
@@ -910,7 +992,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:U2_on_Joshua_Tree_Tour_2017_Brussels_8-1-17.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "AC/DC",
@@ -921,7 +1004,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Paul_Stacey_band_at_606_Club.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Guns N' Roses",
@@ -932,7 +1016,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:VozaRock.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 6,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Metallica",
@@ -943,7 +1028,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Metallic_Starling_group_RWD3.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Nirvana (band)",
@@ -954,7 +1040,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Nirvana_Studios_%E2%80%A2_Custom_Circus%E2%80%A2_Mara_Vicente_(Daniella_Vol%27s_daughter)_%E2%80%A2_Le_Cabaret_Rock_band_2013.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Linkin Park",
@@ -965,7 +1052,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 9,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "The Cranberries",
@@ -976,7 +1064,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Electric_Blue_Experience_-_band_portrait_-_2026.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 4,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Scorpions (band)",
@@ -987,7 +1076,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Scorpions_-_01.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 5,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Europe (band)",
@@ -998,7 +1088,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Europe_live_in_T%C3%B8nsberg_2025_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 5,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Aerosmith",
@@ -1009,7 +1100,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Aerosmith_member.png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "The Rolling Stones",
@@ -1020,7 +1112,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Pink Floyd",
@@ -1031,7 +1124,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kavan_band_2013.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 6,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Scooter (band)",
@@ -1042,7 +1136,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Scooter_Chapter_7.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Snap!",
@@ -1053,7 +1148,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Northern_Constabulary_Pipe_Band_at_Pitlochry_Highland_Games_Scotland_(4984633254).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 4,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "La Bouche",
@@ -1064,7 +1160,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Hat,_woman,_portrait,_ribbon_Fortepan_6295.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Corona (band)",
@@ -1075,7 +1172,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Show_Corona_na_Feira_LGBT_(8916017293).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Vengaboys",
@@ -1086,7 +1184,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Vengaboys.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 4,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "ATB",
@@ -1097,7 +1196,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Pramod_Mahajan_portrait_2025.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.2833333333333333,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Robert Miles",
@@ -1108,7 +1208,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Robert_Miles_by_Salim_Lamrani_(cropped)_(377x500).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.29973474801061006,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Daft Punk",
@@ -1119,7 +1220,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Daft_Punk_in_2013_2-_centered.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 2,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Avicii",
@@ -1130,7 +1232,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.5416666666666666,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "David Guetta",
@@ -1141,7 +1244,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.51875,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Calvin Harris",
@@ -1152,7 +1256,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:CalvinVenice.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.3466666666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Tiësto",
@@ -1163,7 +1268,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:DJ_Ti%C3%ABsto_2011.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.5541666666666667,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Armin van Buuren",
@@ -1174,7 +1280,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Armin_van_Buuren,_November_2025_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.41458333333333336,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Martin Garrix",
@@ -1185,7 +1292,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Martin_Garrix_(December_2026).png",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.525,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Swedish House Mafia",
@@ -1196,7 +1304,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Swedish_house_mafia_2.jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 3,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Kygo",
@@ -1207,7 +1316,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Wolfgang_Boss_presented_a_multi-platinum-gold_award_to_Kygo._(cropped)_(cropped).jpg",
     "changes": "Face-focused square crop, resized, WebP; grayscale on website",
     "face_score": 0.48932676518883417,
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Axl Rose",
@@ -1217,7 +1327,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Glasto2023_(239_of_468)_(53009325175)_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Jon Bon Jovi",
@@ -1227,7 +1338,8 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Jon_Bon_Jovi_at_Health_Datapalooza_Event.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Steven Tyler",
@@ -1237,7 +1349,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Steven_Tyler_by_Gage_Skidmore_3.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Mick Jagger",
@@ -1247,7 +1360,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "Bono",
@@ -1257,7 +1371,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Dave Gahan",
@@ -1267,7 +1382,8 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dave_Gahan_Oct_4_2022_(1)_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Kurt Cobain",
@@ -1277,7 +1393,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "James Hetfield",
@@ -1287,7 +1404,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:James_Hetfield_2025_Marvel_Stadium_(8).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Brian Johnson",
@@ -1297,7 +1415,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Jaguar%27s_%27Perfect_Ten%27_-_Most_important_and_iconic_Jaguar_cars_(-2022464677).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Anthony Kiedis",
@@ -1307,7 +1426,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Anthony_Kiedis_2022.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Dolores O’Riordan",
@@ -1317,7 +1437,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dolores_O%27Riordan_2016_(cropped).jpeg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Marie Fredriksson",
@@ -1327,7 +1448,8 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Roxette_2014-04-08_002_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Gwen Stefani",
@@ -1337,7 +1459,8 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_(cropped)_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Agnetha Fältskog",
@@ -1347,7 +1470,8 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Agnetha_F%C3%A4ltskog_2013-07-22_002_(cropped).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Anni-Frid Lyngstad",
@@ -1357,7 +1481,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Anni-Frid_Lyngstad_May_2013.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Petr Janda (musician)",
@@ -1367,7 +1492,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Petr_janda.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1966
   },
   {
     "name": "David Koller",
@@ -1377,7 +1503,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:David_Koller_2019.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Josef Vojtek",
@@ -1387,7 +1514,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Josef_Vojtek_-_Kab%C3%A1t.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Lou Fanánek Hagen",
@@ -1397,7 +1525,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lou_Fan%C3%A1nek_Hagen_2019.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Michal Hrůza",
@@ -1407,7 +1536,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Michal_Hr%C5%AFza_2021.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Matěj Ruppert",
@@ -1417,7 +1547,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Monkey_Business_ve_Vala%C5%A1sk%C3%A9m_Mezi%C5%99%C3%AD%C4%8D%C3%AD_2019_(43).jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Jožo Ráž",
@@ -1427,7 +1558,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Jozo_Raz_2016-01_Kristalove_kridlo_2015_b_crop.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Vašo Patejdl",
@@ -1437,7 +1569,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:20070428_221002_Vaso_Patejdl.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1986
   },
   {
     "name": "Janko Lehotský",
@@ -1447,7 +1580,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:J%C3%A1n_Lehotsk%C3%BD,_2016.jpg",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1976
   },
   {
     "name": "Zuzana Smatanová",
@@ -1457,7 +1591,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Smatanova_crop1.JPG",
     "changes": "Square crop, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Paul van Dyk",
@@ -1467,7 +1602,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Paul_van_Dyk_2022_(3x4_cropped).jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Paul Oakenfold",
@@ -1477,7 +1613,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Paul_Oakenfold.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Ferry Corsten",
@@ -1487,7 +1624,8 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:DJ_Ferry_Corsten_performing_at_Gouryella_show_in_2025.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Hardwell",
@@ -1497,7 +1635,8 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:DJ_Hardwell_performing_at_Parookaville_2024.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Martin Solveig",
@@ -1507,7 +1646,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:MartinSolveig.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Afrojack",
@@ -1517,7 +1657,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Afrojack_2012.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Steve Aoki",
@@ -1527,7 +1668,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Steve_Aoki_by_Gage_Skidmore.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Dimitri Vegas & Like Mike",
@@ -1537,7 +1679,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:20220615_Ushuaia_Tomorrowland_Opening_0004_2048x1365px.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Alesso",
@@ -1547,7 +1690,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Alesso_profile.png",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Skrillex",
@@ -1557,7 +1701,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_(cropped).jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Deadmau5",
@@ -1567,7 +1712,8 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Deadmau5_Belknap_Park_2023_(cropped).jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Alan Walker (music producer)",
@@ -1577,7 +1723,8 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Alan_Walker_visits_Spangdahlem.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Nicky Romero",
@@ -1587,7 +1734,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Nicky_Romero_Nofame.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Robin Schulz",
@@ -1597,7 +1745,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Robin_Schulz_(Veld_2017).jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Felix Jaehn",
@@ -1607,7 +1756,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:1LIVE_Krone_2016_-_1700_-_Roter_Teppich_-_Felix_Jaehn-6370.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Purple Disco Machine",
@@ -1617,7 +1767,8 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Purple_Disco_Machine_2018.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Armand van Helden",
@@ -1627,7 +1778,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:130606_DuckSauce_938.tif",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 1996
   },
   {
     "name": "Benny Benassi",
@@ -1637,7 +1789,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bennyvegas.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Darude",
@@ -1647,7 +1800,8 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Darude_photo_in_2015.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "Timmy Trumpet",
@@ -1657,7 +1811,8 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Timmy-Trumpet-WIkipedia.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "W&W",
@@ -1667,7 +1822,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:DJ-duo_W%26W.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Diplo",
@@ -1677,7 +1833,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Diplo_2014_Press_Photo_(cropped).jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2005
   },
   {
     "name": "DJ Snake",
@@ -1687,7 +1844,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:DJS-Presskit05_(cropped).jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "Major Lazer",
@@ -1697,7 +1855,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Diplo_and_Walshy_Fire_of_Major_Lazer_@_Flow_2015.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   },
   {
     "name": "The Chainsmokers",
@@ -1707,6 +1866,7 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Chainsmokers_2024_(cropped)_3.jpg",
     "changes": "Full image fitted into square, resized, WebP; grayscale on website",
-    "needs_identity_review": true
+    "needs_identity_review": true,
+    "peak_year": 2018
   }
 ]
